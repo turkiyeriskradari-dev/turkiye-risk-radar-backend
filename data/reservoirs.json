@@ -1,6 +1,6 @@
 {
   "source": "Türkiye Barajlar (barajdolulukoranlari.com) - ÜÇÜNCÜ TARAF, GAYRİRESMİ",
-  "last_updated": "2026-11-28T12:19:07.953778+00:00",
+  "last_updated": "2026-11-28T20:24:00.273593+00:00",
   "record_count": 30,
   "data": [
     {
@@ -95,15 +95,7 @@
       "name": "Eğrekkaya Barajı",
       "havza": "Sakarya",
       "province": null,
-      "fill_percentage": 56.3,
-      "measured_date": "28 Kasım 2026",
-      "hes_capacity_mw": null
-    },
-    {
-      "name": "Çubuk 2 Barajı",
-      "havza": "Sakarya",
-      "province": null,
-      "fill_percentage": 52.8,
+      "fill_percentage": 56.2,
       "measured_date": "28 Kasım 2026",
       "hes_capacity_mw": null
     },
@@ -111,7 +103,15 @@
       "name": "Kurtboğazı Barajı",
       "havza": "Sakarya",
       "province": null,
-      "fill_percentage": 52.7,
+      "fill_percentage": 52.9,
+      "measured_date": "28 Kasım 2026",
+      "hes_capacity_mw": null
+    },
+    {
+      "name": "Çubuk 2 Barajı",
+      "havza": "Sakarya",
+      "province": null,
+      "fill_percentage": 52.9,
       "measured_date": "28 Kasım 2026",
       "hes_capacity_mw": null
     },
@@ -119,7 +119,7 @@
       "name": "Kavşakkaya Barajı",
       "havza": "Sakarya",
       "province": null,
-      "fill_percentage": 43.4,
+      "fill_percentage": 43.5,
       "measured_date": "28 Kasım 2026",
       "hes_capacity_mw": null
     },
@@ -143,7 +143,7 @@
       "name": "Akyar Barajı",
       "havza": "Sakarya",
       "province": null,
-      "fill_percentage": 32.1,
+      "fill_percentage": 31.8,
       "measured_date": "28 Kasım 2026",
       "hes_capacity_mw": null
     },
@@ -207,7 +207,7 @@
       "name": "Kargalı Barajı",
       "havza": "Sakarya",
       "province": null,
-      "fill_percentage": 11.3,
+      "fill_percentage": 11.6,
       "measured_date": "28 Kasım 2026",
       "hes_capacity_mw": null
     },
