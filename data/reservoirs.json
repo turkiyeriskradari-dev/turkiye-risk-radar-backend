@@ -1,6 +1,6 @@
 {
   "source": "Türkiye Barajlar (barajdolulukoranlari.com) - ÜÇÜNCÜ TARAF, GAYRİRESMİ",
-  "last_updated": "2026-12-04T10:47:56.470751+00:00",
+  "last_updated": "2026-12-04T19:29:42.993619+00:00",
   "record_count": 30,
   "data": [
     {
@@ -31,7 +31,7 @@
       "name": "Doğancı Ve Nilüfer Barajı",
       "havza": "Susurluk",
       "province": null,
-      "fill_percentage": 77.6,
+      "fill_percentage": 77.4,
       "measured_date": "04 Aralık 2026",
       "hes_capacity_mw": null
     },
