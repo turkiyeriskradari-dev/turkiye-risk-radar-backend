@@ -1,6 +1,6 @@
 {
   "source": "Türkiye Barajlar (barajdolulukoranlari.com) - ÜÇÜNCÜ TARAF, GAYRİRESMİ",
-  "last_updated": "2026-12-11T09:56:13.227740+00:00",
+  "last_updated": "2026-12-12T02:57:56.687533+00:00",
   "record_count": 30,
   "data": [
     {
@@ -31,7 +31,7 @@
       "name": "Doğancı Ve Nilüfer Barajı",
       "havza": "Susurluk",
       "province": null,
-      "fill_percentage": 75.9,
+      "fill_percentage": 75.4,
       "measured_date": "11 Aralık 2026",
       "hes_capacity_mw": null
     },
@@ -95,7 +95,15 @@
       "name": "Eğrekkaya Barajı",
       "havza": "Sakarya",
       "province": null,
-      "fill_percentage": 55.3,
+      "fill_percentage": 55.2,
+      "measured_date": "11 Aralık 2026",
+      "hes_capacity_mw": null
+    },
+    {
+      "name": "Kurtboğazı Barajı",
+      "havza": "Sakarya",
+      "province": null,
+      "fill_percentage": 54.7,
       "measured_date": "11 Aralık 2026",
       "hes_capacity_mw": null
     },
@@ -108,18 +116,10 @@
       "hes_capacity_mw": null
     },
     {
-      "name": "Kurtboğazı Barajı",
-      "havza": "Sakarya",
-      "province": null,
-      "fill_percentage": 54.6,
-      "measured_date": "11 Aralık 2026",
-      "hes_capacity_mw": null
-    },
-    {
       "name": "Kavşakkaya Barajı",
       "havza": "Sakarya",
       "province": null,
-      "fill_percentage": 43.8,
+      "fill_percentage": 43.7,
       "measured_date": "11 Aralık 2026",
       "hes_capacity_mw": null
     },
@@ -135,7 +135,7 @@
       "name": "Çamlıdere Barajı",
       "havza": "Sakarya",
       "province": null,
-      "fill_percentage": 32.9,
+      "fill_percentage": 32.8,
       "measured_date": "11 Aralık 2026",
       "hes_capacity_mw": null
     },
@@ -148,18 +148,18 @@
       "hes_capacity_mw": null
     },
     {
-      "name": "Akyar Barajı",
-      "havza": "Sakarya",
-      "province": null,
-      "fill_percentage": 29.4,
-      "measured_date": "11 Aralık 2026",
-      "hes_capacity_mw": null
-    },
-    {
       "name": "Gördes Barajı",
       "havza": "Gediz",
       "province": null,
       "fill_percentage": 29.2,
+      "measured_date": "11 Aralık 2026",
+      "hes_capacity_mw": null
+    },
+    {
+      "name": "Akyar Barajı",
+      "havza": "Sakarya",
+      "province": null,
+      "fill_percentage": 29.1,
       "measured_date": "11 Aralık 2026",
       "hes_capacity_mw": null
     },
@@ -199,7 +199,7 @@
       "name": "Kargalı Barajı",
       "havza": "Sakarya",
       "province": null,
-      "fill_percentage": 12.7,
+      "fill_percentage": 13.1,
       "measured_date": "11 Aralık 2026",
       "hes_capacity_mw": null
     },
