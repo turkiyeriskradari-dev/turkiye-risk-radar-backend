@@ -1,33 +1,33 @@
 {
   "source": "Hava Durumu Risk Gostergesi (Open-Meteo tahminine dayali, bagimsiz hesaplama)",
-  "last_updated": "2026-12-13T22:47:15.406009+00:00",
+  "last_updated": "2026-12-14T10:19:20.856077+00:00",
   "record_count": 81,
   "data": [
     {
       "province": "Adana",
       "forecast_date": "2026-12-14",
-      "precipitation_mm": 6.5,
-      "wind_speed_max_kmh": 11.2,
-      "temperature_max_c": 13.1,
+      "precipitation_mm": 5.5,
+      "wind_speed_max_kmh": 14.3,
+      "temperature_max_c": 12.7,
       "temperature_min_c": 10.3,
       "alerts": []
     },
     {
       "province": "Adıyaman",
       "forecast_date": "2026-12-14",
-      "precipitation_mm": 0.0,
+      "precipitation_mm": 0.2,
       "wind_speed_max_kmh": 7.3,
       "temperature_max_c": 8.5,
-      "temperature_min_c": 5.5,
+      "temperature_min_c": 5.6,
       "alerts": []
     },
     {
       "province": "Afyonkarahisar",
       "forecast_date": "2026-12-14",
       "precipitation_mm": 0.0,
-      "wind_speed_max_kmh": 11.8,
+      "wind_speed_max_kmh": 11.4,
       "temperature_max_c": 3.5,
-      "temperature_min_c": -4.0,
+      "temperature_min_c": -3.5,
       "alerts": [
         {
           "type": "Aşırı Soğuk",
@@ -38,10 +38,10 @@
     {
       "province": "Ağrı",
       "forecast_date": "2026-12-14",
-      "precipitation_mm": 0.1,
-      "wind_speed_max_kmh": 2.7,
-      "temperature_max_c": -0.0,
-      "temperature_min_c": -6.8,
+      "precipitation_mm": 0.2,
+      "wind_speed_max_kmh": 3.6,
+      "temperature_max_c": 1.0,
+      "temperature_min_c": -7.7,
       "alerts": [
         {
           "type": "Aşırı Soğuk",
@@ -52,19 +52,19 @@
     {
       "province": "Amasya",
       "forecast_date": "2026-12-14",
-      "precipitation_mm": 5.2,
-      "wind_speed_max_kmh": 5.4,
+      "precipitation_mm": 4.5,
+      "wind_speed_max_kmh": 5.8,
       "temperature_max_c": 5.4,
-      "temperature_min_c": 1.6,
+      "temperature_min_c": 1.4,
       "alerts": []
     },
     {
       "province": "Ankara",
       "forecast_date": "2026-12-14",
       "precipitation_mm": 0.0,
-      "wind_speed_max_kmh": 4.5,
-      "temperature_max_c": 2.8,
-      "temperature_min_c": -2.8,
+      "wind_speed_max_kmh": 4.7,
+      "temperature_max_c": 2.5,
+      "temperature_min_c": -2.3,
       "alerts": [
         {
           "type": "Aşırı Soğuk",
@@ -76,18 +76,18 @@
       "province": "Antalya",
       "forecast_date": "2026-12-14",
       "precipitation_mm": 0.0,
-      "wind_speed_max_kmh": 19.8,
-      "temperature_max_c": 16.7,
-      "temperature_min_c": 10.8,
+      "wind_speed_max_kmh": 20.0,
+      "temperature_max_c": 16.5,
+      "temperature_min_c": 10.6,
       "alerts": []
     },
     {
       "province": "Artvin",
       "forecast_date": "2026-12-14",
-      "precipitation_mm": 2.1,
-      "wind_speed_max_kmh": 8.7,
-      "temperature_max_c": 5.1,
-      "temperature_min_c": 4.2,
+      "precipitation_mm": 3.2,
+      "wind_speed_max_kmh": 7.8,
+      "temperature_max_c": 5.3,
+      "temperature_min_c": 3.9,
       "alerts": []
     },
     {
@@ -95,17 +95,17 @@
       "forecast_date": "2026-12-14",
       "precipitation_mm": 0.0,
       "wind_speed_max_kmh": 7.4,
-      "temperature_max_c": 10.1,
-      "temperature_min_c": 2.8,
+      "temperature_max_c": 10.0,
+      "temperature_min_c": 1.5,
       "alerts": []
     },
     {
       "province": "Balıkesir",
       "forecast_date": "2026-12-14",
       "precipitation_mm": 0.0,
-      "wind_speed_max_kmh": 6.6,
-      "temperature_max_c": 5.9,
-      "temperature_min_c": -1.2,
+      "wind_speed_max_kmh": 6.4,
+      "temperature_max_c": 4.7,
+      "temperature_min_c": -1.9,
       "alerts": [
         {
           "type": "Aşırı Soğuk",
@@ -117,9 +117,9 @@
       "province": "Bilecik",
       "forecast_date": "2026-12-14",
       "precipitation_mm": 0.0,
-      "wind_speed_max_kmh": 10.9,
-      "temperature_max_c": 5.2,
-      "temperature_min_c": -2.3,
+      "wind_speed_max_kmh": 8.3,
+      "temperature_max_c": 4.6,
+      "temperature_min_c": -2.9,
       "alerts": [
         {
           "type": "Aşırı Soğuk",
@@ -131,9 +131,9 @@
       "province": "Bingöl",
       "forecast_date": "2026-12-14",
       "precipitation_mm": 0.0,
-      "wind_speed_max_kmh": 8.4,
-      "temperature_max_c": 2.5,
-      "temperature_min_c": -2.1,
+      "wind_speed_max_kmh": 8.6,
+      "temperature_max_c": 2.8,
+      "temperature_min_c": -1.7,
       "alerts": [
         {
           "type": "Aşırı Soğuk",
@@ -144,10 +144,10 @@
     {
       "province": "Bitlis",
       "forecast_date": "2026-12-14",
-      "precipitation_mm": 0.0,
-      "wind_speed_max_kmh": 7.2,
-      "temperature_max_c": 2.9,
-      "temperature_min_c": -2.7,
+      "precipitation_mm": 0.2,
+      "wind_speed_max_kmh": 6.9,
+      "temperature_max_c": 2.7,
+      "temperature_min_c": -2.5,
       "alerts": [
         {
           "type": "Aşırı Soğuk",
@@ -159,9 +159,9 @@
       "province": "Bolu",
       "forecast_date": "2026-12-14",
       "precipitation_mm": 0.0,
-      "wind_speed_max_kmh": 11.8,
-      "temperature_max_c": -1.0,
-      "temperature_min_c": -11.0,
+      "wind_speed_max_kmh": 11.5,
+      "temperature_max_c": -1.2,
+      "temperature_min_c": -12.1,
       "alerts": [
         {
           "type": "Aşırı Soğuk",
@@ -173,8 +173,8 @@
       "province": "Burdur",
       "forecast_date": "2026-12-14",
       "precipitation_mm": 0.0,
-      "wind_speed_max_kmh": 8.8,
-      "temperature_max_c": 5.1,
+      "wind_speed_max_kmh": 7.4,
+      "temperature_max_c": 5.0,
       "temperature_min_c": -0.7,
       "alerts": [
         {
@@ -187,9 +187,9 @@
       "province": "Bursa",
       "forecast_date": "2026-12-14",
       "precipitation_mm": 0.0,
-      "wind_speed_max_kmh": 6.6,
-      "temperature_max_c": 6.5,
-      "temperature_min_c": -1.7,
+      "wind_speed_max_kmh": 5.4,
+      "temperature_max_c": 5.7,
+      "temperature_min_c": -2.2,
       "alerts": [
         {
           "type": "Aşırı Soğuk",
@@ -201,18 +201,18 @@
       "province": "Çanakkale",
       "forecast_date": "2026-12-14",
       "precipitation_mm": 0.0,
-      "wind_speed_max_kmh": 3.4,
-      "temperature_max_c": 9.1,
-      "temperature_min_c": 1.0,
+      "wind_speed_max_kmh": 3.7,
+      "temperature_max_c": 8.6,
+      "temperature_min_c": 0.1,
       "alerts": []
     },
     {
       "province": "Çankırı",
       "forecast_date": "2026-12-14",
       "precipitation_mm": 0.0,
-      "wind_speed_max_kmh": 11.5,
-      "temperature_max_c": 3.8,
-      "temperature_min_c": -1.2,
+      "wind_speed_max_kmh": 12.5,
+      "temperature_max_c": 3.7,
+      "temperature_min_c": -1.3,
       "alerts": [
         {
           "type": "Aşırı Soğuk",
@@ -223,37 +223,37 @@
     {
       "province": "Çorum",
       "forecast_date": "2026-12-14",
-      "precipitation_mm": 1.2,
-      "wind_speed_max_kmh": 8.5,
+      "precipitation_mm": 0.9,
+      "wind_speed_max_kmh": 7.4,
       "temperature_max_c": 3.1,
-      "temperature_min_c": 0.3,
+      "temperature_min_c": 0.2,
       "alerts": []
     },
     {
       "province": "Denizli",
       "forecast_date": "2026-12-14",
       "precipitation_mm": 0.0,
-      "wind_speed_max_kmh": 7.6,
-      "temperature_max_c": 7.6,
-      "temperature_min_c": 1.1,
+      "wind_speed_max_kmh": 7.2,
+      "temperature_max_c": 7.5,
+      "temperature_min_c": 0.4,
       "alerts": []
     },
     {
       "province": "Diyarbakır",
       "forecast_date": "2026-12-14",
       "precipitation_mm": 0.0,
-      "wind_speed_max_kmh": 4.0,
-      "temperature_max_c": 8.4,
-      "temperature_min_c": 0.9,
+      "wind_speed_max_kmh": 4.7,
+      "temperature_max_c": 9.3,
+      "temperature_min_c": 1.8,
       "alerts": []
     },
     {
       "province": "Edirne",
       "forecast_date": "2026-12-14",
       "precipitation_mm": 0.0,
-      "wind_speed_max_kmh": 4.8,
-      "temperature_max_c": 5.8,
-      "temperature_min_c": -1.2,
+      "wind_speed_max_kmh": 4.7,
+      "temperature_max_c": 5.0,
+      "temperature_min_c": -2.1,
       "alerts": [
         {
           "type": "Aşırı Soğuk",
@@ -264,19 +264,19 @@
     {
       "province": "Elazığ",
       "forecast_date": "2026-12-14",
-      "precipitation_mm": 0.3,
-      "wind_speed_max_kmh": 4.7,
+      "precipitation_mm": 0.0,
+      "wind_speed_max_kmh": 4.3,
       "temperature_max_c": 3.7,
-      "temperature_min_c": 1.3,
+      "temperature_min_c": 1.6,
       "alerts": []
     },
     {
       "province": "Erzincan",
       "forecast_date": "2026-12-14",
-      "precipitation_mm": 0.0,
-      "wind_speed_max_kmh": 5.2,
-      "temperature_max_c": 2.6,
-      "temperature_min_c": -1.0,
+      "precipitation_mm": 0.1,
+      "wind_speed_max_kmh": 5.5,
+      "temperature_max_c": 2.8,
+      "temperature_min_c": -0.3,
       "alerts": [
         {
           "type": "Aşırı Soğuk",
@@ -288,9 +288,9 @@
       "province": "Erzurum",
       "forecast_date": "2026-12-14",
       "precipitation_mm": 0.0,
-      "wind_speed_max_kmh": 5.4,
-      "temperature_max_c": -1.7,
-      "temperature_min_c": -6.1,
+      "wind_speed_max_kmh": 5.2,
+      "temperature_max_c": -1.1,
+      "temperature_min_c": -5.2,
       "alerts": [
         {
           "type": "Aşırı Soğuk",
@@ -302,9 +302,9 @@
       "province": "Eskişehir",
       "forecast_date": "2026-12-14",
       "precipitation_mm": 0.0,
-      "wind_speed_max_kmh": 13.4,
-      "temperature_max_c": 2.6,
-      "temperature_min_c": -4.0,
+      "wind_speed_max_kmh": 12.1,
+      "temperature_max_c": 2.2,
+      "temperature_min_c": -3.9,
       "alerts": [
         {
           "type": "Aşırı Soğuk",
@@ -315,42 +315,37 @@
     {
       "province": "Gaziantep",
       "forecast_date": "2026-12-14",
-      "precipitation_mm": 0.9,
-      "wind_speed_max_kmh": 10.6,
-      "temperature_max_c": 6.9,
-      "temperature_min_c": 4.5,
+      "precipitation_mm": 1.3,
+      "wind_speed_max_kmh": 10.7,
+      "temperature_max_c": 6.8,
+      "temperature_min_c": 4.3,
       "alerts": []
     },
     {
       "province": "Giresun",
       "forecast_date": "2026-12-14",
-      "precipitation_mm": 6.5,
-      "wind_speed_max_kmh": 11.0,
-      "temperature_max_c": 7.8,
-      "temperature_min_c": 5.5,
+      "precipitation_mm": 7.8,
+      "wind_speed_max_kmh": 12.5,
+      "temperature_max_c": 7.7,
+      "temperature_min_c": 5.2,
       "alerts": []
     },
     {
       "province": "Gümüşhane",
       "forecast_date": "2026-12-14",
-      "precipitation_mm": 1.3,
-      "wind_speed_max_kmh": 6.4,
-      "temperature_max_c": 3.9,
-      "temperature_min_c": -0.3,
-      "alerts": [
-        {
-          "type": "Aşırı Soğuk",
-          "level": "Sarı"
-        }
-      ]
+      "precipitation_mm": 2.3,
+      "wind_speed_max_kmh": 5.9,
+      "temperature_max_c": 4.2,
+      "temperature_min_c": 0.8,
+      "alerts": []
     },
     {
       "province": "Hakkari",
       "forecast_date": "2026-12-14",
       "precipitation_mm": 0.0,
-      "wind_speed_max_kmh": 4.3,
-      "temperature_max_c": 1.4,
-      "temperature_min_c": -8.1,
+      "wind_speed_max_kmh": 4.2,
+      "temperature_max_c": 2.2,
+      "temperature_min_c": -8.6,
       "alerts": [
         {
           "type": "Aşırı Soğuk",
@@ -361,10 +356,10 @@
     {
       "province": "Hatay",
       "forecast_date": "2026-12-14",
-      "precipitation_mm": 4.6,
-      "wind_speed_max_kmh": 14.1,
-      "temperature_max_c": 12.5,
-      "temperature_min_c": 9.3,
+      "precipitation_mm": 4.4,
+      "wind_speed_max_kmh": 14.3,
+      "temperature_max_c": 12.0,
+      "temperature_min_c": 9.6,
       "alerts": []
     },
     {
@@ -372,8 +367,8 @@
       "forecast_date": "2026-12-14",
       "precipitation_mm": 0.0,
       "wind_speed_max_kmh": 5.4,
-      "temperature_max_c": 4.9,
-      "temperature_min_c": -1.3,
+      "temperature_max_c": 5.0,
+      "temperature_min_c": -1.1,
       "alerts": [
         {
           "type": "Aşırı Soğuk",
@@ -384,19 +379,19 @@
     {
       "province": "Mersin",
       "forecast_date": "2026-12-14",
-      "precipitation_mm": 15.7,
+      "precipitation_mm": 12.9,
       "wind_speed_max_kmh": 13.7,
-      "temperature_max_c": 14.1,
-      "temperature_min_c": 10.8,
+      "temperature_max_c": 14.0,
+      "temperature_min_c": 10.9,
       "alerts": []
     },
     {
       "province": "İstanbul",
       "forecast_date": "2026-12-14",
       "precipitation_mm": 0.0,
-      "wind_speed_max_kmh": 10.8,
-      "temperature_max_c": 8.0,
-      "temperature_min_c": 2.5,
+      "wind_speed_max_kmh": 11.6,
+      "temperature_max_c": 7.5,
+      "temperature_min_c": 1.7,
       "alerts": []
     },
     {
@@ -405,7 +400,7 @@
       "precipitation_mm": 0.0,
       "wind_speed_max_kmh": 5.2,
       "temperature_max_c": 10.2,
-      "temperature_min_c": -0.3,
+      "temperature_min_c": -1.0,
       "alerts": [
         {
           "type": "Aşırı Soğuk",
@@ -418,8 +413,8 @@
       "forecast_date": "2026-12-14",
       "precipitation_mm": 0.0,
       "wind_speed_max_kmh": 5.2,
-      "temperature_max_c": -0.6,
-      "temperature_min_c": -13.1,
+      "temperature_max_c": 0.1,
+      "temperature_min_c": -10.3,
       "alerts": [
         {
           "type": "Aşırı Soğuk",
@@ -431,9 +426,9 @@
       "province": "Kastamonu",
       "forecast_date": "2026-12-14",
       "precipitation_mm": 0.0,
-      "wind_speed_max_kmh": 6.8,
-      "temperature_max_c": 0.1,
-      "temperature_min_c": -7.1,
+      "wind_speed_max_kmh": 6.3,
+      "temperature_max_c": -0.0,
+      "temperature_min_c": -6.8,
       "alerts": [
         {
           "type": "Aşırı Soğuk",
@@ -444,19 +439,19 @@
     {
       "province": "Kayseri",
       "forecast_date": "2026-12-14",
-      "precipitation_mm": 3.2,
-      "wind_speed_max_kmh": 5.0,
+      "precipitation_mm": 2.9,
+      "wind_speed_max_kmh": 5.4,
       "temperature_max_c": 4.0,
-      "temperature_min_c": 1.5,
+      "temperature_min_c": 1.2,
       "alerts": []
     },
     {
       "province": "Kırklareli",
       "forecast_date": "2026-12-14",
       "precipitation_mm": 0.0,
-      "wind_speed_max_kmh": 6.2,
-      "temperature_max_c": 5.6,
-      "temperature_min_c": -2.0,
+      "wind_speed_max_kmh": 5.9,
+      "temperature_max_c": 4.9,
+      "temperature_min_c": -2.1,
       "alerts": [
         {
           "type": "Aşırı Soğuk",
@@ -467,19 +462,24 @@
     {
       "province": "Kırşehir",
       "forecast_date": "2026-12-14",
-      "precipitation_mm": 0.1,
-      "wind_speed_max_kmh": 7.7,
-      "temperature_max_c": 3.5,
-      "temperature_min_c": 0.4,
-      "alerts": []
+      "precipitation_mm": 0.0,
+      "wind_speed_max_kmh": 8.6,
+      "temperature_max_c": 3.2,
+      "temperature_min_c": -0.1,
+      "alerts": [
+        {
+          "type": "Aşırı Soğuk",
+          "level": "Sarı"
+        }
+      ]
     },
     {
       "province": "Kocaeli",
       "forecast_date": "2026-12-14",
       "precipitation_mm": 0.0,
-      "wind_speed_max_kmh": 3.9,
-      "temperature_max_c": 5.6,
-      "temperature_min_c": -1.4,
+      "wind_speed_max_kmh": 3.7,
+      "temperature_max_c": 4.9,
+      "temperature_min_c": -2.3,
       "alerts": [
         {
           "type": "Aşırı Soğuk",
@@ -491,8 +491,8 @@
       "province": "Konya",
       "forecast_date": "2026-12-14",
       "precipitation_mm": 0.0,
-      "wind_speed_max_kmh": 8.8,
-      "temperature_max_c": 3.0,
+      "wind_speed_max_kmh": 9.9,
+      "temperature_max_c": 3.1,
       "temperature_min_c": -0.4,
       "alerts": [
         {
@@ -505,9 +505,9 @@
       "province": "Kütahya",
       "forecast_date": "2026-12-14",
       "precipitation_mm": 0.0,
-      "wind_speed_max_kmh": 8.9,
-      "temperature_max_c": 3.3,
-      "temperature_min_c": -4.0,
+      "wind_speed_max_kmh": 8.1,
+      "temperature_max_c": 3.2,
+      "temperature_min_c": -3.7,
       "alerts": [
         {
           "type": "Aşırı Soğuk",
@@ -519,17 +519,17 @@
       "province": "Malatya",
       "forecast_date": "2026-12-14",
       "precipitation_mm": 0.3,
-      "wind_speed_max_kmh": 6.2,
+      "wind_speed_max_kmh": 5.6,
       "temperature_max_c": 4.7,
-      "temperature_min_c": 2.0,
+      "temperature_min_c": 1.9,
       "alerts": []
     },
     {
       "province": "Manisa",
       "forecast_date": "2026-12-14",
       "precipitation_mm": 0.0,
-      "wind_speed_max_kmh": 6.0,
-      "temperature_max_c": 6.9,
+      "wind_speed_max_kmh": 6.3,
+      "temperature_max_c": 6.6,
       "temperature_min_c": -1.2,
       "alerts": [
         {
@@ -541,27 +541,27 @@
     {
       "province": "Kahramanmaraş",
       "forecast_date": "2026-12-14",
-      "precipitation_mm": 1.1,
-      "wind_speed_max_kmh": 6.1,
-      "temperature_max_c": 9.2,
-      "temperature_min_c": 5.7,
+      "precipitation_mm": 1.4,
+      "wind_speed_max_kmh": 6.5,
+      "temperature_max_c": 9.0,
+      "temperature_min_c": 6.2,
       "alerts": []
     },
     {
       "province": "Mardin",
       "forecast_date": "2026-12-14",
       "precipitation_mm": 0.0,
-      "wind_speed_max_kmh": 8.3,
+      "wind_speed_max_kmh": 8.0,
       "temperature_max_c": 8.9,
-      "temperature_min_c": 3.0,
+      "temperature_min_c": 2.8,
       "alerts": []
     },
     {
       "province": "Muğla",
       "forecast_date": "2026-12-14",
       "precipitation_mm": 0.0,
-      "wind_speed_max_kmh": 9.7,
-      "temperature_max_c": 10.8,
+      "wind_speed_max_kmh": 10.2,
+      "temperature_max_c": 11.0,
       "temperature_min_c": 1.9,
       "alerts": []
     },
@@ -569,9 +569,9 @@
       "province": "Muş",
       "forecast_date": "2026-12-14",
       "precipitation_mm": 0.0,
-      "wind_speed_max_kmh": 6.4,
-      "temperature_max_c": -2.6,
-      "temperature_min_c": -6.4,
+      "wind_speed_max_kmh": 7.9,
+      "temperature_max_c": -1.4,
+      "temperature_min_c": -5.2,
       "alerts": [
         {
           "type": "Aşırı Soğuk",
@@ -582,19 +582,19 @@
     {
       "province": "Nevşehir",
       "forecast_date": "2026-12-14",
-      "precipitation_mm": 2.9,
-      "wind_speed_max_kmh": 5.4,
-      "temperature_max_c": 3.2,
+      "precipitation_mm": 3.0,
+      "wind_speed_max_kmh": 5.9,
+      "temperature_max_c": 3.6,
       "temperature_min_c": 0.2,
       "alerts": []
     },
     {
       "province": "Niğde",
       "forecast_date": "2026-12-14",
-      "precipitation_mm": 0.9,
-      "wind_speed_max_kmh": 8.4,
-      "temperature_max_c": 3.8,
-      "temperature_min_c": -0.2,
+      "precipitation_mm": 1.0,
+      "wind_speed_max_kmh": 8.7,
+      "temperature_max_c": 4.0,
+      "temperature_min_c": -0.5,
       "alerts": [
         {
           "type": "Aşırı Soğuk",
@@ -605,28 +605,28 @@
     {
       "province": "Ordu",
       "forecast_date": "2026-12-14",
-      "precipitation_mm": 3.1,
-      "wind_speed_max_kmh": 8.6,
+      "precipitation_mm": 3.5,
+      "wind_speed_max_kmh": 8.7,
       "temperature_max_c": 8.3,
-      "temperature_min_c": 4.9,
+      "temperature_min_c": 4.8,
       "alerts": []
     },
     {
       "province": "Rize",
       "forecast_date": "2026-12-14",
-      "precipitation_mm": 14.9,
+      "precipitation_mm": 14.7,
       "wind_speed_max_kmh": 17.1,
-      "temperature_max_c": 9.8,
-      "temperature_min_c": 7.2,
+      "temperature_max_c": 10.0,
+      "temperature_min_c": 8.0,
       "alerts": []
     },
     {
       "province": "Sakarya",
       "forecast_date": "2026-12-14",
       "precipitation_mm": 0.0,
-      "wind_speed_max_kmh": 3.7,
-      "temperature_max_c": 9.3,
-      "temperature_min_c": 0.0,
+      "wind_speed_max_kmh": 3.9,
+      "temperature_max_c": 7.4,
+      "temperature_min_c": -0.7,
       "alerts": [
         {
           "type": "Aşırı Soğuk",
@@ -637,37 +637,37 @@
     {
       "province": "Samsun",
       "forecast_date": "2026-12-14",
-      "precipitation_mm": 3.1,
-      "wind_speed_max_kmh": 9.7,
-      "temperature_max_c": 8.6,
-      "temperature_min_c": 4.3,
+      "precipitation_mm": 3.3,
+      "wind_speed_max_kmh": 9.3,
+      "temperature_max_c": 8.4,
+      "temperature_min_c": 3.9,
       "alerts": []
     },
     {
       "province": "Siirt",
       "forecast_date": "2026-12-14",
       "precipitation_mm": 0.0,
-      "wind_speed_max_kmh": 6.3,
-      "temperature_max_c": 7.9,
-      "temperature_min_c": 2.7,
+      "wind_speed_max_kmh": 5.8,
+      "temperature_max_c": 8.2,
+      "temperature_min_c": 3.5,
       "alerts": []
     },
     {
       "province": "Sinop",
       "forecast_date": "2026-12-14",
       "precipitation_mm": 0.0,
-      "wind_speed_max_kmh": 19.7,
-      "temperature_max_c": 8.7,
-      "temperature_min_c": 1.4,
+      "wind_speed_max_kmh": 17.5,
+      "temperature_max_c": 8.5,
+      "temperature_min_c": 0.9,
       "alerts": []
     },
     {
       "province": "Sivas",
       "forecast_date": "2026-12-14",
-      "precipitation_mm": 3.8,
-      "wind_speed_max_kmh": 5.6,
-      "temperature_max_c": 1.6,
-      "temperature_min_c": -0.4,
+      "precipitation_mm": 3.1,
+      "wind_speed_max_kmh": 5.4,
+      "temperature_max_c": 1.8,
+      "temperature_min_c": -0.3,
       "alerts": [
         {
           "type": "Aşırı Soğuk",
@@ -679,9 +679,9 @@
       "province": "Tekirdağ",
       "forecast_date": "2026-12-14",
       "precipitation_mm": 0.0,
-      "wind_speed_max_kmh": 8.7,
-      "temperature_max_c": 8.2,
-      "temperature_min_c": -0.6,
+      "wind_speed_max_kmh": 7.8,
+      "temperature_max_c": 7.3,
+      "temperature_min_c": -1.7,
       "alerts": [
         {
           "type": "Aşırı Soğuk",
@@ -692,51 +692,46 @@
     {
       "province": "Tokat",
       "forecast_date": "2026-12-14",
-      "precipitation_mm": 4.0,
-      "wind_speed_max_kmh": 15.5,
-      "temperature_max_c": 5.4,
-      "temperature_min_c": 2.0,
+      "precipitation_mm": 3.9,
+      "wind_speed_max_kmh": 13.7,
+      "temperature_max_c": 6.1,
+      "temperature_min_c": 2.1,
       "alerts": []
     },
     {
       "province": "Trabzon",
       "forecast_date": "2026-12-14",
-      "precipitation_mm": 6.7,
-      "wind_speed_max_kmh": 30.1,
-      "temperature_max_c": 9.6,
-      "temperature_min_c": 7.3,
+      "precipitation_mm": 9.6,
+      "wind_speed_max_kmh": 31.5,
+      "temperature_max_c": 9.7,
+      "temperature_min_c": 7.7,
       "alerts": []
     },
     {
       "province": "Tunceli",
       "forecast_date": "2026-12-14",
-      "precipitation_mm": 0.6,
-      "wind_speed_max_kmh": 7.1,
-      "temperature_max_c": 3.7,
-      "temperature_min_c": 0.0,
-      "alerts": [
-        {
-          "type": "Aşırı Soğuk",
-          "level": "Sarı"
-        }
-      ]
+      "precipitation_mm": 1.3,
+      "wind_speed_max_kmh": 5.9,
+      "temperature_max_c": 3.6,
+      "temperature_min_c": 0.5,
+      "alerts": []
     },
     {
       "province": "Şanlıurfa",
       "forecast_date": "2026-12-14",
       "precipitation_mm": 0.0,
-      "wind_speed_max_kmh": 7.7,
-      "temperature_max_c": 10.5,
-      "temperature_min_c": 4.4,
+      "wind_speed_max_kmh": 8.6,
+      "temperature_max_c": 10.8,
+      "temperature_min_c": 4.1,
       "alerts": []
     },
     {
       "province": "Uşak",
       "forecast_date": "2026-12-14",
       "precipitation_mm": 0.0,
-      "wind_speed_max_kmh": 7.2,
-      "temperature_max_c": 4.9,
-      "temperature_min_c": -1.9,
+      "wind_speed_max_kmh": 7.6,
+      "temperature_max_c": 4.7,
+      "temperature_min_c": -2.2,
       "alerts": [
         {
           "type": "Aşırı Soğuk",
@@ -748,9 +743,9 @@
       "province": "Van",
       "forecast_date": "2026-12-14",
       "precipitation_mm": 0.0,
-      "wind_speed_max_kmh": 8.6,
-      "temperature_max_c": 1.5,
-      "temperature_min_c": -4.7,
+      "wind_speed_max_kmh": 8.3,
+      "temperature_max_c": 1.7,
+      "temperature_min_c": -4.4,
       "alerts": [
         {
           "type": "Aşırı Soğuk",
@@ -761,9 +756,9 @@
     {
       "province": "Yozgat",
       "forecast_date": "2026-12-14",
-      "precipitation_mm": 0.8,
-      "wind_speed_max_kmh": 10.5,
-      "temperature_max_c": 0.4,
+      "precipitation_mm": 0.5,
+      "wind_speed_max_kmh": 8.6,
+      "temperature_max_c": 0.3,
       "temperature_min_c": -2.3,
       "alerts": [
         {
@@ -776,27 +771,32 @@
       "province": "Zonguldak",
       "forecast_date": "2026-12-14",
       "precipitation_mm": 0.0,
-      "wind_speed_max_kmh": 7.9,
-      "temperature_max_c": 7.0,
-      "temperature_min_c": 0.1,
-      "alerts": []
+      "wind_speed_max_kmh": 7.6,
+      "temperature_max_c": 6.6,
+      "temperature_min_c": -0.2,
+      "alerts": [
+        {
+          "type": "Aşırı Soğuk",
+          "level": "Sarı"
+        }
+      ]
     },
     {
       "province": "Aksaray",
       "forecast_date": "2026-12-14",
-      "precipitation_mm": 1.8,
-      "wind_speed_max_kmh": 6.4,
-      "temperature_max_c": 3.0,
+      "precipitation_mm": 1.5,
+      "wind_speed_max_kmh": 7.1,
+      "temperature_max_c": 3.3,
       "temperature_min_c": 0.2,
       "alerts": []
     },
     {
       "province": "Bayburt",
       "forecast_date": "2026-12-14",
-      "precipitation_mm": 0.0,
-      "wind_speed_max_kmh": 8.4,
-      "temperature_max_c": -0.1,
-      "temperature_min_c": -4.4,
+      "precipitation_mm": 0.5,
+      "wind_speed_max_kmh": 8.0,
+      "temperature_max_c": 0.4,
+      "temperature_min_c": -3.9,
       "alerts": [
         {
           "type": "Aşırı Soğuk",
@@ -807,24 +807,19 @@
     {
       "province": "Karaman",
       "forecast_date": "2026-12-14",
-      "precipitation_mm": 5.1,
-      "wind_speed_max_kmh": 4.6,
-      "temperature_max_c": 2.8,
-      "temperature_min_c": 0.0,
-      "alerts": [
-        {
-          "type": "Aşırı Soğuk",
-          "level": "Sarı"
-        }
-      ]
+      "precipitation_mm": 4.5,
+      "wind_speed_max_kmh": 4.1,
+      "temperature_max_c": 3.0,
+      "temperature_min_c": 0.1,
+      "alerts": []
     },
     {
       "province": "Kırıkkale",
       "forecast_date": "2026-12-14",
       "precipitation_mm": 0.0,
-      "wind_speed_max_kmh": 4.3,
-      "temperature_max_c": 4.3,
-      "temperature_min_c": -0.7,
+      "wind_speed_max_kmh": 4.4,
+      "temperature_max_c": 4.0,
+      "temperature_min_c": -1.1,
       "alerts": [
         {
           "type": "Aşırı Soğuk",
@@ -836,18 +831,18 @@
       "province": "Batman",
       "forecast_date": "2026-12-14",
       "precipitation_mm": 0.0,
-      "wind_speed_max_kmh": 4.0,
-      "temperature_max_c": 6.2,
-      "temperature_min_c": 2.9,
+      "wind_speed_max_kmh": 4.7,
+      "temperature_max_c": 7.4,
+      "temperature_min_c": 3.3,
       "alerts": []
     },
     {
       "province": "Şırnak",
       "forecast_date": "2026-12-14",
       "precipitation_mm": 0.0,
-      "wind_speed_max_kmh": 9.2,
-      "temperature_max_c": 7.4,
-      "temperature_min_c": 1.2,
+      "wind_speed_max_kmh": 8.8,
+      "temperature_max_c": 7.6,
+      "temperature_min_c": 0.8,
       "alerts": []
     },
     {
@@ -855,8 +850,8 @@
       "forecast_date": "2026-12-14",
       "precipitation_mm": 0.0,
       "wind_speed_max_kmh": 6.6,
-      "temperature_max_c": 5.0,
-      "temperature_min_c": -1.8,
+      "temperature_max_c": 4.7,
+      "temperature_min_c": -2.5,
       "alerts": [
         {
           "type": "Aşırı Soğuk",
@@ -868,9 +863,9 @@
       "province": "Ardahan",
       "forecast_date": "2026-12-14",
       "precipitation_mm": 0.0,
-      "wind_speed_max_kmh": 3.7,
-      "temperature_max_c": -1.5,
-      "temperature_min_c": -13.1,
+      "wind_speed_max_kmh": 3.8,
+      "temperature_max_c": -1.0,
+      "temperature_min_c": -11.7,
       "alerts": [
         {
           "type": "Aşırı Soğuk",
@@ -882,9 +877,9 @@
       "province": "Iğdır",
       "forecast_date": "2026-12-14",
       "precipitation_mm": 0.0,
-      "wind_speed_max_kmh": 3.8,
-      "temperature_max_c": 4.9,
-      "temperature_min_c": -1.5,
+      "wind_speed_max_kmh": 2.6,
+      "temperature_max_c": 4.2,
+      "temperature_min_c": -1.3,
       "alerts": [
         {
           "type": "Aşırı Soğuk",
@@ -896,17 +891,22 @@
       "province": "Yalova",
       "forecast_date": "2026-12-14",
       "precipitation_mm": 0.0,
-      "wind_speed_max_kmh": 9.0,
-      "temperature_max_c": 9.0,
-      "temperature_min_c": 0.8,
-      "alerts": []
+      "wind_speed_max_kmh": 8.6,
+      "temperature_max_c": 8.4,
+      "temperature_min_c": -0.1,
+      "alerts": [
+        {
+          "type": "Aşırı Soğuk",
+          "level": "Sarı"
+        }
+      ]
     },
     {
       "province": "Karabük",
       "forecast_date": "2026-12-14",
       "precipitation_mm": 0.0,
-      "wind_speed_max_kmh": 6.4,
-      "temperature_max_c": 4.4,
+      "wind_speed_max_kmh": 6.1,
+      "temperature_max_c": 4.2,
       "temperature_min_c": -1.5,
       "alerts": [
         {
@@ -918,28 +918,28 @@
     {
       "province": "Kilis",
       "forecast_date": "2026-12-14",
-      "precipitation_mm": 1.9,
-      "wind_speed_max_kmh": 14.1,
-      "temperature_max_c": 8.6,
-      "temperature_min_c": 6.1,
+      "precipitation_mm": 2.5,
+      "wind_speed_max_kmh": 14.8,
+      "temperature_max_c": 8.2,
+      "temperature_min_c": 5.9,
       "alerts": []
     },
     {
       "province": "Osmaniye",
       "forecast_date": "2026-12-14",
-      "precipitation_mm": 0.3,
-      "wind_speed_max_kmh": 7.9,
+      "precipitation_mm": 0.0,
+      "wind_speed_max_kmh": 7.7,
       "temperature_max_c": 14.7,
-      "temperature_min_c": 8.8,
+      "temperature_min_c": 9.6,
       "alerts": []
     },
     {
       "province": "Düzce",
       "forecast_date": "2026-12-14",
       "precipitation_mm": 0.0,
-      "wind_speed_max_kmh": 4.9,
-      "temperature_max_c": 6.5,
-      "temperature_min_c": -1.8,
+      "wind_speed_max_kmh": 5.2,
+      "temperature_max_c": 5.9,
+      "temperature_min_c": -1.7,
       "alerts": [
         {
           "type": "Aşırı Soğuk",
