@@ -1,6 +1,6 @@
 {
   "source": "Türkiye Barajlar (barajdolulukoranlari.com) - ÜÇÜNCÜ TARAF, GAYRİRESMİ",
-  "last_updated": "2026-12-14T10:19:21.636371+00:00",
+  "last_updated": "2026-12-15T07:48:41.047895+00:00",
   "record_count": 30,
   "data": [
     {
@@ -8,15 +8,7 @@
       "havza": "Kızılırmak",
       "province": null,
       "fill_percentage": 100.0,
-      "measured_date": "14 Aralık 2026",
-      "hes_capacity_mw": null
-    },
-    {
-      "name": "Tepekışla",
-      "havza": "Yeşilırmak",
-      "province": null,
-      "fill_percentage": 85.2,
-      "measured_date": "14 Aralık 2026",
+      "measured_date": "15 Aralık 2026",
       "hes_capacity_mw": null
     },
     {
@@ -24,7 +16,7 @@
       "havza": "Marmara",
       "province": null,
       "fill_percentage": 84.3,
-      "measured_date": "14 Aralık 2026",
+      "measured_date": "15 Aralık 2026",
       "hes_capacity_mw": null
     },
     {
@@ -32,15 +24,23 @@
       "havza": "Marmara",
       "province": null,
       "fill_percentage": 81.0,
-      "measured_date": "14 Aralık 2026",
+      "measured_date": "15 Aralık 2026",
       "hes_capacity_mw": null
     },
     {
       "name": "Doğancı Ve Nilüfer Barajı",
       "havza": "Susurluk",
       "province": null,
-      "fill_percentage": 75.4,
-      "measured_date": "14 Aralık 2026",
+      "fill_percentage": 76.7,
+      "measured_date": "15 Aralık 2026",
+      "hes_capacity_mw": null
+    },
+    {
+      "name": "Tepekışla",
+      "havza": "Yeşilırmak",
+      "province": null,
+      "fill_percentage": 76.3,
+      "measured_date": "15 Aralık 2026",
       "hes_capacity_mw": null
     },
     {
@@ -48,7 +48,7 @@
       "havza": "Marmara",
       "province": null,
       "fill_percentage": 75.0,
-      "measured_date": "14 Aralık 2026",
+      "measured_date": "15 Aralık 2026",
       "hes_capacity_mw": null
     },
     {
@@ -56,23 +56,23 @@
       "havza": "Marmara",
       "province": null,
       "fill_percentage": 74.0,
-      "measured_date": "14 Aralık 2026",
+      "measured_date": "15 Aralık 2026",
       "hes_capacity_mw": null
     },
     {
       "name": "Boyabat",
       "havza": "Kızılırmak",
       "province": null,
-      "fill_percentage": 67.2,
-      "measured_date": "14 Aralık 2026",
+      "fill_percentage": 68.2,
+      "measured_date": "15 Aralık 2026",
       "hes_capacity_mw": null
     },
     {
       "name": "Morgedik",
       "havza": "Van Gölü",
       "province": null,
-      "fill_percentage": 66.5,
-      "measured_date": "14 Aralık 2026",
+      "fill_percentage": 65.8,
+      "measured_date": "15 Aralık 2026",
       "hes_capacity_mw": null
     },
     {
@@ -80,7 +80,15 @@
       "havza": "Marmara",
       "province": null,
       "fill_percentage": 60.8,
-      "measured_date": "14 Aralık 2026",
+      "measured_date": "15 Aralık 2026",
+      "hes_capacity_mw": null
+    },
+    {
+      "name": "Kurtboğazı Barajı",
+      "havza": "Sakarya",
+      "province": null,
+      "fill_percentage": 56.7,
+      "measured_date": "15 Aralık 2026",
       "hes_capacity_mw": null
     },
     {
@@ -88,39 +96,31 @@
       "havza": "Marmara",
       "province": null,
       "fill_percentage": 56.3,
-      "measured_date": "14 Aralık 2026",
-      "hes_capacity_mw": null
-    },
-    {
-      "name": "Eğrekkaya Barajı",
-      "havza": "Sakarya",
-      "province": null,
-      "fill_percentage": 55.2,
-      "measured_date": "14 Aralık 2026",
-      "hes_capacity_mw": null
-    },
-    {
-      "name": "Kurtboğazı Barajı",
-      "havza": "Sakarya",
-      "province": null,
-      "fill_percentage": 55.1,
-      "measured_date": "14 Aralık 2026",
+      "measured_date": "15 Aralık 2026",
       "hes_capacity_mw": null
     },
     {
       "name": "Çubuk 2 Barajı",
       "havza": "Sakarya",
       "province": null,
-      "fill_percentage": 54.9,
-      "measured_date": "14 Aralık 2026",
+      "fill_percentage": 56.2,
+      "measured_date": "15 Aralık 2026",
+      "hes_capacity_mw": null
+    },
+    {
+      "name": "Eğrekkaya Barajı",
+      "havza": "Sakarya",
+      "province": null,
+      "fill_percentage": 55.9,
+      "measured_date": "15 Aralık 2026",
       "hes_capacity_mw": null
     },
     {
       "name": "Kavşakkaya Barajı",
       "havza": "Sakarya",
       "province": null,
-      "fill_percentage": 43.7,
-      "measured_date": "14 Aralık 2026",
+      "fill_percentage": 44.2,
+      "measured_date": "15 Aralık 2026",
       "hes_capacity_mw": null
     },
     {
@@ -128,15 +128,15 @@
       "havza": "Marmara",
       "province": null,
       "fill_percentage": 35.5,
-      "measured_date": "14 Aralık 2026",
+      "measured_date": "15 Aralık 2026",
       "hes_capacity_mw": null
     },
     {
       "name": "Çamlıdere Barajı",
       "havza": "Sakarya",
       "province": null,
-      "fill_percentage": 32.8,
-      "measured_date": "14 Aralık 2026",
+      "fill_percentage": 33.1,
+      "measured_date": "15 Aralık 2026",
       "hes_capacity_mw": null
     },
     {
@@ -144,7 +144,7 @@
       "havza": "Marmara",
       "province": null,
       "fill_percentage": 31.5,
-      "measured_date": "14 Aralık 2026",
+      "measured_date": "15 Aralık 2026",
       "hes_capacity_mw": null
     },
     {
@@ -152,15 +152,15 @@
       "havza": "Gediz",
       "province": null,
       "fill_percentage": 29.2,
-      "measured_date": "14 Aralık 2026",
+      "measured_date": "15 Aralık 2026",
       "hes_capacity_mw": null
     },
     {
       "name": "Akyar Barajı",
       "havza": "Sakarya",
       "province": null,
-      "fill_percentage": 28.6,
-      "measured_date": "14 Aralık 2026",
+      "fill_percentage": 29.0,
+      "measured_date": "15 Aralık 2026",
       "hes_capacity_mw": null
     },
     {
@@ -168,7 +168,7 @@
       "havza": "Marmara",
       "province": null,
       "fill_percentage": 26.0,
-      "measured_date": "14 Aralık 2026",
+      "measured_date": "15 Aralık 2026",
       "hes_capacity_mw": null
     },
     {
@@ -176,7 +176,7 @@
       "havza": "Sakarya",
       "province": null,
       "fill_percentage": 26.0,
-      "measured_date": "14 Aralık 2026",
+      "measured_date": "15 Aralık 2026",
       "hes_capacity_mw": null
     },
     {
@@ -184,7 +184,7 @@
       "havza": "Marmara",
       "province": null,
       "fill_percentage": 20.4,
-      "measured_date": "14 Aralık 2026",
+      "measured_date": "15 Aralık 2026",
       "hes_capacity_mw": null
     },
     {
@@ -192,15 +192,15 @@
       "havza": "Marmara",
       "province": null,
       "fill_percentage": 18.2,
-      "measured_date": "14 Aralık 2026",
+      "measured_date": "15 Aralık 2026",
       "hes_capacity_mw": null
     },
     {
       "name": "Kargalı Barajı",
       "havza": "Sakarya",
       "province": null,
-      "fill_percentage": 13.7,
-      "measured_date": "14 Aralık 2026",
+      "fill_percentage": 15.5,
+      "measured_date": "15 Aralık 2026",
       "hes_capacity_mw": null
     },
     {
@@ -208,7 +208,7 @@
       "havza": "Sakarya",
       "province": null,
       "fill_percentage": 11.7,
-      "measured_date": "14 Aralık 2026",
+      "measured_date": "15 Aralık 2026",
       "hes_capacity_mw": null
     },
     {
@@ -216,15 +216,23 @@
       "havza": "Marmara",
       "province": null,
       "fill_percentage": 9.9,
-      "measured_date": "14 Aralık 2026",
+      "measured_date": "15 Aralık 2026",
       "hes_capacity_mw": null
     },
     {
       "name": "Balkusan",
       "havza": "Doğu Akdeniz",
       "province": null,
-      "fill_percentage": 7.3,
-      "measured_date": "14 Aralık 2026",
+      "fill_percentage": 8.5,
+      "measured_date": "15 Aralık 2026",
+      "hes_capacity_mw": null
+    },
+    {
+      "name": "Yalnızardıç",
+      "havza": "Doğu Akdeniz",
+      "province": null,
+      "fill_percentage": 6.1,
+      "measured_date": "15 Aralık 2026",
       "hes_capacity_mw": null
     },
     {
@@ -232,15 +240,7 @@
       "havza": "Marmara",
       "province": null,
       "fill_percentage": 2.6,
-      "measured_date": "14 Aralık 2026",
-      "hes_capacity_mw": null
-    },
-    {
-      "name": "Yalnızardıç",
-      "havza": "Doğu Akdeniz",
-      "province": null,
-      "fill_percentage": 2.2,
-      "measured_date": "14 Aralık 2026",
+      "measured_date": "15 Aralık 2026",
       "hes_capacity_mw": null
     }
   ],
