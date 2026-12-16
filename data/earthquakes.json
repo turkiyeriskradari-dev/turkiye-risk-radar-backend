@@ -1,8 +1,618 @@
 {
   "source": "Kandilli Rasathanesi (api.orhanaydogdu.com.tr uzerinden)",
-  "last_updated": "2026-12-15T07:48:38.467327+00:00",
-  "record_count": 67,
+  "last_updated": "2026-12-16T03:17:19.229234+00:00",
+  "record_count": 69,
   "data": [
+    {
+      "id": "zmhFde249ngJE",
+      "title": "DEDEKOY-(CANKIRI)",
+      "magnitude": 1.7,
+      "depth_km": 7.5,
+      "date_utc": "2026-12-16 05:52:12",
+      "latitude": 40.499,
+      "longitude": 33.8082,
+      "location_name": "Çankırı"
+    },
+    {
+      "id": "Gj76twGBWQpVv",
+      "title": "MECITOZU (CORUM)",
+      "magnitude": 2.6,
+      "depth_km": 5,
+      "date_utc": "2026-12-16 05:43:38",
+      "latitude": 40.5278,
+      "longitude": 35.305,
+      "location_name": "Çorum"
+    },
+    {
+      "id": "sX2jpDUcRhAMr",
+      "title": "KOSELER-OVACIK (TUNCELI)",
+      "magnitude": 1.5,
+      "depth_km": 23.9,
+      "date_utc": "2026-12-16 05:41:33",
+      "latitude": 39.4235,
+      "longitude": 39.1363,
+      "location_name": "Tunceli"
+    },
+    {
+      "id": "63BzBeCtztEiM",
+      "title": "AKTAS-SINDIRGI (BALIKESIR)",
+      "magnitude": 2,
+      "depth_km": 9,
+      "date_utc": "2026-12-16 05:35:18",
+      "latitude": 39.1587,
+      "longitude": 28.1718,
+      "location_name": "Balıkesir"
+    },
+    {
+      "id": "DPeFtqemlICyy",
+      "title": "GUZELKOY ACIKLARI-TEKIRDAG (MARMARA DENIZI)",
+      "magnitude": 1.6,
+      "depth_km": 7.2,
+      "date_utc": "2026-12-16 05:34:22",
+      "latitude": 40.6932,
+      "longitude": 27.4878,
+      "location_name": "Marmara Denizi"
+    },
+    {
+      "id": "0JblEx3kehJ85",
+      "title": "AKOLUK-FEKE (ADANA)",
+      "magnitude": 1.6,
+      "depth_km": 5,
+      "date_utc": "2026-12-16 05:29:19",
+      "latitude": 37.7437,
+      "longitude": 36.0693,
+      "location_name": "Adana"
+    },
+    {
+      "id": "B6cQXpZQ_K7my",
+      "title": "BEGRE-DOGANSEHIR (MALATYA)",
+      "magnitude": 1.7,
+      "depth_km": 6.4,
+      "date_utc": "2026-12-16 05:18:43",
+      "latitude": 38.0765,
+      "longitude": 37.695,
+      "location_name": "Kahramanmaraş"
+    },
+    {
+      "id": "gZHRfZbvhnuOl",
+      "title": "OTMANLAR-KOYCEGIZ (MUGLA)",
+      "magnitude": 2.1,
+      "depth_km": 6.4,
+      "date_utc": "2026-12-16 04:52:35",
+      "latitude": 37.048,
+      "longitude": 28.9257,
+      "location_name": "Muğla"
+    },
+    {
+      "id": "L74AuRNhkZx3Z",
+      "title": "KISACIKLI-FEKE (ADANA)",
+      "magnitude": 1.5,
+      "depth_km": 5,
+      "date_utc": "2026-12-16 04:50:21",
+      "latitude": 37.7683,
+      "longitude": 35.8038,
+      "location_name": "Adana"
+    },
+    {
+      "id": "7nhp4QHggi4iQ",
+      "title": "SINANDEDE-SINDIRGI (BALIKESIR)",
+      "magnitude": 1.6,
+      "depth_km": 9.6,
+      "date_utc": "2026-12-16 04:48:04",
+      "latitude": 39.1663,
+      "longitude": 28.1587,
+      "location_name": "Balıkesir"
+    },
+    {
+      "id": "AkdtX79ZjEZn0",
+      "title": "KARAMAGARA-KIRIKHAN (HATAY)",
+      "magnitude": 1.4,
+      "depth_km": 1.8,
+      "date_utc": "2026-12-16 04:17:44",
+      "latitude": 36.5477,
+      "longitude": 36.3933,
+      "location_name": "Hatay"
+    },
+    {
+      "id": "It_Ow1U22MHv1",
+      "title": "ISIKLI-YESILYURT (MALATYA)",
+      "magnitude": 0.9,
+      "depth_km": 24.2,
+      "date_utc": "2026-12-16 03:59:03",
+      "latitude": 38.2233,
+      "longitude": 38.0575,
+      "location_name": "Malatya"
+    },
+    {
+      "id": "I2Tf29A5nPKeO",
+      "title": "MARMARA DENIZI",
+      "magnitude": 0.9,
+      "depth_km": 3.6,
+      "date_utc": "2026-12-16 03:40:16",
+      "latitude": 40.7305,
+      "longitude": 27.5257,
+      "location_name": "Marmara Denizi"
+    },
+    {
+      "id": "EN5k1vhqCwmEf",
+      "title": "KARBASAN-HISARCIK (KUTAHYA)",
+      "magnitude": 1.8,
+      "depth_km": 9.6,
+      "date_utc": "2026-12-16 03:11:28",
+      "latitude": 39.2035,
+      "longitude": 29.4135,
+      "location_name": "Kütahya"
+    },
+    {
+      "id": "hp3u077RlyYvb",
+      "title": "MARMARA DENIZI",
+      "magnitude": 1.5,
+      "depth_km": 15.1,
+      "date_utc": "2026-12-16 03:00:13",
+      "latitude": 40.7467,
+      "longitude": 28.0818,
+      "location_name": "Marmara Denizi"
+    },
+    {
+      "id": "o9jzGRShaLmfq",
+      "title": "COKYASAR-(KAHRAMANMARAS)",
+      "magnitude": 1.9,
+      "depth_km": 6.8,
+      "date_utc": "2026-12-16 02:16:11",
+      "latitude": 37.5188,
+      "longitude": 37.0452,
+      "location_name": "Kahramanmaraş"
+    },
+    {
+      "id": "FDG7WOnF277qi",
+      "title": "DEMIRKAPI-SIRVAN (SIIRT)",
+      "magnitude": 1.8,
+      "depth_km": 5,
+      "date_utc": "2026-12-16 02:07:39",
+      "latitude": 38.0935,
+      "longitude": 42.0725,
+      "location_name": "Siirt"
+    },
+    {
+      "id": "HH50MTsbqLVfp",
+      "title": "SAMLAR-BASAKSEHIR (ISTANBUL)",
+      "magnitude": 2.5,
+      "depth_km": 16.7,
+      "date_utc": "2026-12-16 01:48:45",
+      "latitude": 41.0857,
+      "longitude": 28.7283,
+      "location_name": "İstanbul"
+    },
+    {
+      "id": "iURK5uhwF8MB4",
+      "title": "ONIKI ADALAR (EGE DENIZI)",
+      "magnitude": 2,
+      "depth_km": 117.2,
+      "date_utc": "2026-12-16 01:34:49",
+      "latitude": 36.5723,
+      "longitude": 27.0282,
+      "location_name": "Ege Denizi"
+    },
+    {
+      "id": "TSR_6NVRA0nQn",
+      "title": "SAMLAR-BASAKSEHIR (ISTANBUL)",
+      "magnitude": 1.4,
+      "depth_km": 13.4,
+      "date_utc": "2026-12-16 01:24:16",
+      "latitude": 41.0932,
+      "longitude": 28.7468,
+      "location_name": "İstanbul"
+    },
+    {
+      "id": "038hQ4bsTSIw9",
+      "title": "AKOLUK-FEKE (ADANA)",
+      "magnitude": 1.3,
+      "depth_km": 5,
+      "date_utc": "2026-12-16 01:05:12",
+      "latitude": 37.7397,
+      "longitude": 36.0972,
+      "location_name": "Adana"
+    },
+    {
+      "id": "SMLn9FZ1_xBHF",
+      "title": "IMALI-TURKOGLU (KAHRAMANMARAS)",
+      "magnitude": 1.4,
+      "depth_km": 5,
+      "date_utc": "2026-12-16 00:27:59",
+      "latitude": 37.351,
+      "longitude": 36.7172,
+      "location_name": "Kahramanmaraş"
+    },
+    {
+      "id": "hwmDesSCZtXAQ",
+      "title": "ULUKOY-(MALATYA)",
+      "magnitude": 1.5,
+      "depth_km": 7.6,
+      "date_utc": "2026-12-16 00:16:56",
+      "latitude": 38.1882,
+      "longitude": 38.4883,
+      "location_name": "Adıyaman"
+    },
+    {
+      "id": "NihOLKPVMGcRW",
+      "title": "CINARCIK (YALOVA)",
+      "magnitude": 1.3,
+      "depth_km": 3.3,
+      "date_utc": "2026-12-15 23:39:59",
+      "latitude": 40.6647,
+      "longitude": 29.0795,
+      "location_name": "Marmara Denizi"
+    },
+    {
+      "id": "YJTjfq7cT6anr",
+      "title": "HALLI-ISKILIP (CORUM)",
+      "magnitude": 1.6,
+      "depth_km": 9.6,
+      "date_utc": "2026-12-15 23:11:34",
+      "latitude": 40.873,
+      "longitude": 34.3523,
+      "location_name": "Çorum"
+    },
+    {
+      "id": "TOE0etzDxdefx",
+      "title": "KOZLUK-KALE (MALATYA)",
+      "magnitude": 1,
+      "depth_km": 5.3,
+      "date_utc": "2026-12-15 22:10:20",
+      "latitude": 38.3677,
+      "longitude": 38.7857,
+      "location_name": "Malatya"
+    },
+    {
+      "id": "OEk3kwHr0adQJ",
+      "title": "EGE DENIZI",
+      "magnitude": 2,
+      "depth_km": 7.1,
+      "date_utc": "2026-12-15 21:57:55",
+      "latitude": 36.6747,
+      "longitude": 25.6443,
+      "location_name": "Ege Denizi"
+    },
+    {
+      "id": "BWj3ond3JkLDC",
+      "title": "FINDIKKOY-DOGANSEHIR (MALATYA)",
+      "magnitude": 1.2,
+      "depth_km": 17.7,
+      "date_utc": "2026-12-15 21:40:48",
+      "latitude": 38.1035,
+      "longitude": 37.7953,
+      "location_name": "Malatya"
+    },
+    {
+      "id": "wVubpYuyAgaIh",
+      "title": "GULENYAKA-ALASEHIR (MANISA)",
+      "magnitude": 0.9,
+      "depth_km": 15.6,
+      "date_utc": "2026-12-15 21:35:58",
+      "latitude": 38.2158,
+      "longitude": 28.5797,
+      "location_name": "Manisa"
+    },
+    {
+      "id": "LvpW7dWUEkBq4",
+      "title": "SUSUZSAHAP-AKSEKI (ANTALYA)",
+      "magnitude": 2.1,
+      "depth_km": 9.6,
+      "date_utc": "2026-12-15 21:34:05",
+      "latitude": 37.1975,
+      "longitude": 31.803,
+      "location_name": "Antalya"
+    },
+    {
+      "id": "5d3Syc87LvwnN",
+      "title": "KARAKOY-DATCA (MUGLA)",
+      "magnitude": 1.4,
+      "depth_km": 14.7,
+      "date_utc": "2026-12-15 20:47:32",
+      "latitude": 36.7607,
+      "longitude": 27.5718,
+      "location_name": "Muğla"
+    },
+    {
+      "id": "iYtE0RdqNhSeP",
+      "title": "KARACAM-KOYCEGIZ (MUGLA)",
+      "magnitude": 1.2,
+      "depth_km": 10.2,
+      "date_utc": "2026-12-15 20:42:41",
+      "latitude": 37.0058,
+      "longitude": 29.0255,
+      "location_name": "Muğla"
+    },
+    {
+      "id": "Lsj8_VmOUdrXh",
+      "title": "GOKOVA KORFEZI (EGE DENIZI)",
+      "magnitude": 2.2,
+      "depth_km": 5.1,
+      "date_utc": "2026-12-15 20:39:47",
+      "latitude": 36.8225,
+      "longitude": 27.5647,
+      "location_name": "Ege Denizi"
+    },
+    {
+      "id": "3YfQbFaPzEK5P",
+      "title": "EGE DENIZI",
+      "magnitude": 2,
+      "depth_km": 18.2,
+      "date_utc": "2026-12-15 20:36:09",
+      "latitude": 36.5797,
+      "longitude": 25.5077,
+      "location_name": "Ege Denizi"
+    },
+    {
+      "id": "ynlcmlDQMAg3L",
+      "title": "KOCAKOY-AYVACIK (CANAKKALE)",
+      "magnitude": 1.5,
+      "depth_km": 11.4,
+      "date_utc": "2026-12-15 20:21:52",
+      "latitude": 39.4988,
+      "longitude": 26.1125,
+      "location_name": "Çanakkale"
+    },
+    {
+      "id": "kVuOhxeOJdDEy",
+      "title": "GOVDELI-DOGANSEHIR (MALATYA)",
+      "magnitude": 1.8,
+      "depth_km": 4.4,
+      "date_utc": "2026-12-15 20:05:05",
+      "latitude": 38.0762,
+      "longitude": 37.5508,
+      "location_name": "Kahramanmaraş"
+    },
+    {
+      "id": "uZohRrLGV7F6Z",
+      "title": "ALTINYAYLA-ANDIRIN (KAHRAMANMARAS)",
+      "magnitude": 2.1,
+      "depth_km": 4.8,
+      "date_utc": "2026-12-15 19:34:07",
+      "latitude": 37.7415,
+      "longitude": 36.481,
+      "location_name": "Kahramanmaraş"
+    },
+    {
+      "id": "cHL1wLijIDeLE",
+      "title": "YESILDERE-SIMAV (KUTAHYA)",
+      "magnitude": 1.4,
+      "depth_km": 4.4,
+      "date_utc": "2026-12-15 19:09:01",
+      "latitude": 39.2817,
+      "longitude": 29.0042,
+      "location_name": "Kütahya"
+    },
+    {
+      "id": "lY0hkjm83Jnia",
+      "title": "CARIKSIZ-EZINE (CANAKKALE)",
+      "magnitude": 1.5,
+      "depth_km": 12.7,
+      "date_utc": "2026-12-15 19:08:14",
+      "latitude": 39.728,
+      "longitude": 26.4017,
+      "location_name": "Çanakkale"
+    },
+    {
+      "id": "YE1rLQJcaGodk",
+      "title": "CUKUROREN-(BOLU)",
+      "magnitude": 1.7,
+      "depth_km": 8.6,
+      "date_utc": "2026-12-15 18:33:51",
+      "latitude": 40.8552,
+      "longitude": 31.6532,
+      "location_name": "Bolu"
+    },
+    {
+      "id": "YI3jNnULCGHE2",
+      "title": "KELHALIL-DOGANSEHIR (MALATYA)",
+      "magnitude": 1.5,
+      "depth_km": 14.6,
+      "date_utc": "2026-12-15 18:16:47",
+      "latitude": 38.1342,
+      "longitude": 37.9187,
+      "location_name": "Malatya"
+    },
+    {
+      "id": "BLojemsvTBv3F",
+      "title": "SUNNETKOY-ELBISTAN (KAHRAMANMARAS)",
+      "magnitude": 1.7,
+      "depth_km": 5,
+      "date_utc": "2026-12-15 18:12:29",
+      "latitude": 38.1143,
+      "longitude": 37.4518,
+      "location_name": "Kahramanmaraş"
+    },
+    {
+      "id": "Fj79dnjyv5oQa",
+      "title": "TOKULLU-SUNGURLU (CORUM)",
+      "magnitude": 2.6,
+      "depth_km": 6.8,
+      "date_utc": "2026-12-15 18:03:47",
+      "latitude": 40.2985,
+      "longitude": 34.1417,
+      "location_name": "Çorum"
+    },
+    {
+      "id": "J76GYBZFInQ9h",
+      "title": "KOCAKOY-AYVACIK (CANAKKALE)",
+      "magnitude": 1.6,
+      "depth_km": 11.8,
+      "date_utc": "2026-12-15 16:49:02",
+      "latitude": 39.5108,
+      "longitude": 26.1387,
+      "location_name": "Çanakkale"
+    },
+    {
+      "id": "Qq73vsDpr5e_u",
+      "title": "SINANDEDE-SINDIRGI (BALIKESIR)",
+      "magnitude": 3.4,
+      "depth_km": 7.5,
+      "date_utc": "2026-12-15 16:24:20",
+      "latitude": 39.1803,
+      "longitude": 28.1492,
+      "location_name": "Balıkesir"
+    },
+    {
+      "id": "xOZdayVsYJgsd",
+      "title": "ALAKIR-SINDIRGI (BALIKESIR)",
+      "magnitude": 2,
+      "depth_km": 15.2,
+      "date_utc": "2026-12-15 16:03:27",
+      "latitude": 39.2172,
+      "longitude": 28.0605,
+      "location_name": "Balıkesir"
+    },
+    {
+      "id": "81CcJzJ4Txf24",
+      "title": "TOMBAK-GOKSUN (KAHRAMANMARAS)",
+      "magnitude": 2.1,
+      "depth_km": 5.2,
+      "date_utc": "2026-12-15 16:00:22",
+      "latitude": 38.1348,
+      "longitude": 36.9743,
+      "location_name": "Kahramanmaraş"
+    },
+    {
+      "id": "ZL4MI5ar8lgsa",
+      "title": "GUCUKSU-GOKSUN (KAHRAMANMARAS)",
+      "magnitude": 1.7,
+      "depth_km": 24.8,
+      "date_utc": "2026-12-15 15:51:37",
+      "latitude": 38.0713,
+      "longitude": 36.6757,
+      "location_name": "Kahramanmaraş"
+    },
+    {
+      "id": "zueWaRNXPsVm_",
+      "title": "ALAKIR-SINDIRGI (BALIKESIR)",
+      "magnitude": 1.6,
+      "depth_km": 8.3,
+      "date_utc": "2026-12-15 15:45:55",
+      "latitude": 39.232,
+      "longitude": 28.0517,
+      "location_name": "Balıkesir"
+    },
+    {
+      "id": "b2Myo7TyJJtiG",
+      "title": "CENGELLI-SARKOY (TEKIRDAG)",
+      "magnitude": 1.1,
+      "depth_km": 0,
+      "date_utc": "2026-12-15 14:22:22",
+      "latitude": 40.69,
+      "longitude": 27.1563,
+      "location_name": "Tekirdağ"
+    },
+    {
+      "id": "c8CjeO34a0nf8",
+      "title": "INCECIK-ELBISTAN (KAHRAMANMARAS)",
+      "magnitude": 1.7,
+      "depth_km": 7.9,
+      "date_utc": "2026-12-15 13:40:26",
+      "latitude": 38.339,
+      "longitude": 37.354,
+      "location_name": "Kahramanmaraş"
+    },
+    {
+      "id": "glzjVnp7Wf0nq",
+      "title": "EGE DENIZI",
+      "magnitude": 2.4,
+      "depth_km": 4.6,
+      "date_utc": "2026-12-15 13:08:59",
+      "latitude": 39.5365,
+      "longitude": 25.7298,
+      "location_name": "Ege Denizi"
+    },
+    {
+      "id": "ETc4eCRReWlFa",
+      "title": "MAZIKOY-BODRUM (MUGLA)",
+      "magnitude": 2.3,
+      "depth_km": 7.8,
+      "date_utc": "2026-12-15 12:50:33",
+      "latitude": 37.0005,
+      "longitude": 27.706,
+      "location_name": "Muğla"
+    },
+    {
+      "id": "BMFtEj7BBgCv_",
+      "title": "IMAMUSAGI-SILIFKE (MERSIN)",
+      "magnitude": 1,
+      "depth_km": 0,
+      "date_utc": "2026-12-15 12:33:52",
+      "latitude": 36.278,
+      "longitude": 33.7378,
+      "location_name": "Mersin"
+    },
+    {
+      "id": "96fmOSWhsOLyK",
+      "title": "SEKKOY-MILAS (MUGLA)",
+      "magnitude": 1.5,
+      "depth_km": 12.6,
+      "date_utc": "2026-12-15 12:17:52",
+      "latitude": 37.1293,
+      "longitude": 27.8932,
+      "location_name": "Muğla"
+    },
+    {
+      "id": "O_YxqAm9IwFsb",
+      "title": "MECIDIYE-EZINE (CANAKKALE)",
+      "magnitude": 1.1,
+      "depth_km": 0,
+      "date_utc": "2026-12-15 12:16:39",
+      "latitude": 39.837,
+      "longitude": 26.2412,
+      "location_name": "Çanakkale"
+    },
+    {
+      "id": "NS9sGmqNnnjLt",
+      "title": "BOZCAADA (CANAKKALE)",
+      "magnitude": 1.2,
+      "depth_km": 8.2,
+      "date_utc": "2026-12-15 12:08:14",
+      "latitude": 39.8272,
+      "longitude": 26.1068,
+      "location_name": "Ege Denizi"
+    },
+    {
+      "id": "_acP0YlBC4b6g",
+      "title": "BOZCAADA (CANAKKALE)",
+      "magnitude": 1.5,
+      "depth_km": 7.2,
+      "date_utc": "2026-12-15 12:03:37",
+      "latitude": 39.8185,
+      "longitude": 26.1213,
+      "location_name": "Ege Denizi"
+    },
+    {
+      "id": "lMRgY1BCQPUWj",
+      "title": "KARAKOY-ALIAGA (IZMIR)",
+      "magnitude": 1.8,
+      "depth_km": 8.8,
+      "date_utc": "2026-12-15 11:34:30",
+      "latitude": 38.798,
+      "longitude": 27.1247,
+      "location_name": "İzmir"
+    },
+    {
+      "id": "bYTq9TyZDjWXk",
+      "title": "KIZILOREN-SOMA (MANISA)",
+      "magnitude": 2,
+      "depth_km": 7.7,
+      "date_utc": "2026-12-15 11:27:25",
+      "latitude": 39.3178,
+      "longitude": 27.633,
+      "location_name": "Manisa"
+    },
+    {
+      "id": "XLd3xv53s1EZ7",
+      "title": "UCHARMAN-AYRANCI (KARAMAN)",
+      "magnitude": 1.8,
+      "depth_km": 14,
+      "date_utc": "2026-12-15 10:48:23",
+      "latitude": 37.3505,
+      "longitude": 33.7882,
+      "location_name": "Karaman"
+    },
     {
       "id": "ZUEqvOZJ7sWuh",
       "title": "GUZELKOY ACIKLARI-TEKIRDAG (MARMARA DENIZI)",
@@ -12,6 +622,16 @@
       "latitude": 40.6955,
       "longitude": 27.5285,
       "location_name": "Marmara Denizi"
+    },
+    {
+      "id": "4TIsbAgR6WC2O",
+      "title": "AKDENIZ",
+      "magnitude": 1.6,
+      "depth_km": 21.8,
+      "date_utc": "2026-12-15 08:56:33",
+      "latitude": 35.9532,
+      "longitude": 29.868,
+      "location_name": "Akdeniz Açıkları (Türkiye)"
     },
     {
       "id": "oij7AYpckS4Kr",
@@ -72,606 +692,6 @@
       "latitude": 37.6752,
       "longitude": 35.8208,
       "location_name": "Adana"
-    },
-    {
-      "id": "8GH_7rLQtMbg4",
-      "title": "SAHINKAYA-SINDIRGI (BALIKESIR)",
-      "magnitude": 1.7,
-      "depth_km": 12.3,
-      "date_utc": "2026-12-15 05:49:53",
-      "latitude": 39.2148,
-      "longitude": 27.9955,
-      "location_name": "Manisa"
-    },
-    {
-      "id": "dm3BEZdQ3cniY",
-      "title": "SAROS KORFEZI (EGE DENIZI)",
-      "magnitude": 0.9,
-      "depth_km": 7.8,
-      "date_utc": "2026-12-15 05:42:17",
-      "latitude": 40.3835,
-      "longitude": 25.9787,
-      "location_name": "Ege Denizi"
-    },
-    {
-      "id": "NQLu38kyrRqGc",
-      "title": "BOLU (BOLU)",
-      "magnitude": 1.1,
-      "depth_km": 13.5,
-      "date_utc": "2026-12-15 05:19:11",
-      "latitude": 40.7248,
-      "longitude": 31.6155,
-      "location_name": "Bolu"
-    },
-    {
-      "id": "tPKMbiqKKYTXA",
-      "title": "EGE DENIZI",
-      "magnitude": 2,
-      "depth_km": 10.5,
-      "date_utc": "2026-12-15 04:37:35",
-      "latitude": 36.1678,
-      "longitude": 27.0607,
-      "location_name": "Ege Denizi"
-    },
-    {
-      "id": "ZdNyGNxWMByNa",
-      "title": "BAYIRLI-SINDIRGI (BALIKESIR)",
-      "magnitude": 2.1,
-      "depth_km": 12.8,
-      "date_utc": "2026-12-15 04:25:11",
-      "latitude": 39.2358,
-      "longitude": 28.1245,
-      "location_name": "Balıkesir"
-    },
-    {
-      "id": "eySsQiAPQEjxi",
-      "title": "UCKUYU-SULTANDAGI (AFYONKARAHISAR)",
-      "magnitude": 1.8,
-      "depth_km": 5.5,
-      "date_utc": "2026-12-15 03:57:46",
-      "latitude": 38.5745,
-      "longitude": 31.4267,
-      "location_name": "Afyon"
-    },
-    {
-      "id": "I4TNSqCsNrvuF",
-      "title": "FINDIK-GOKSUN (KAHRAMANMARAS)",
-      "magnitude": 1.3,
-      "depth_km": 8.1,
-      "date_utc": "2026-12-15 03:37:40",
-      "latitude": 38.0767,
-      "longitude": 36.684,
-      "location_name": "Kahramanmaraş"
-    },
-    {
-      "id": "ze2d12QdoqwLI",
-      "title": "KUSADASI KORFEZI (EGE DENIZI)",
-      "magnitude": 1.5,
-      "depth_km": 7.5,
-      "date_utc": "2026-12-15 03:28:58",
-      "latitude": 37.8607,
-      "longitude": 27.008,
-      "location_name": "Ege Denizi"
-    },
-    {
-      "id": "PyPIIH13PD3iY",
-      "title": "SURGU-DOGANSEHIR (MALATYA)",
-      "magnitude": 0.9,
-      "depth_km": 6,
-      "date_utc": "2026-12-15 03:22:12",
-      "latitude": 38.035,
-      "longitude": 38.0135,
-      "location_name": "Malatya"
-    },
-    {
-      "id": "i8_b_7jkv5R3L",
-      "title": "SARIYATAK-ELBISTAN (KAHRAMANMARAS)",
-      "magnitude": 1.4,
-      "depth_km": 7.3,
-      "date_utc": "2026-12-15 02:35:41",
-      "latitude": 38.434,
-      "longitude": 37.2652,
-      "location_name": "Kahramanmaraş"
-    },
-    {
-      "id": "ekOcPO8tL_ia3",
-      "title": "KIZILGUR-SINDIRGI (BALIKESIR)",
-      "magnitude": 1.4,
-      "depth_km": 7.9,
-      "date_utc": "2026-12-15 02:28:29",
-      "latitude": 39.2362,
-      "longitude": 28.02,
-      "location_name": "Balıkesir"
-    },
-    {
-      "id": "uUi8zgcRjzZzc",
-      "title": "KIRECKOY-GOKSUN (KAHRAMANMARAS)",
-      "magnitude": 0.9,
-      "depth_km": 28.7,
-      "date_utc": "2026-12-15 02:27:01",
-      "latitude": 37.9847,
-      "longitude": 36.5065,
-      "location_name": "Kahramanmaraş"
-    },
-    {
-      "id": "mCq3hB9jE6MT7",
-      "title": "GOLCUK-(BOLU)",
-      "magnitude": 1.7,
-      "depth_km": 4.9,
-      "date_utc": "2026-12-15 01:43:52",
-      "latitude": 40.8268,
-      "longitude": 31.6708,
-      "location_name": "Bolu"
-    },
-    {
-      "id": "S81dLDlCaywRy",
-      "title": "BOZELI-EZINE (CANAKKALE)",
-      "magnitude": 2,
-      "depth_km": 14,
-      "date_utc": "2026-12-15 01:34:31",
-      "latitude": 39.6883,
-      "longitude": 26.3593,
-      "location_name": "Çanakkale"
-    },
-    {
-      "id": "gWfQ385yRQAvl",
-      "title": "HAMITBEY-CEYHAN (ADANA)",
-      "magnitude": 1.4,
-      "depth_km": 4.6,
-      "date_utc": "2026-12-15 00:40:06",
-      "latitude": 37.1128,
-      "longitude": 35.8282,
-      "location_name": "Adana"
-    },
-    {
-      "id": "rnE3PLz6kyZiH",
-      "title": "KONAKKURAN-FEKE (ADANA)",
-      "magnitude": 1,
-      "depth_km": 21.1,
-      "date_utc": "2026-12-15 00:35:54",
-      "latitude": 37.748,
-      "longitude": 35.7822,
-      "location_name": "Adana"
-    },
-    {
-      "id": "HKWnInaWE6Rrs",
-      "title": "HIRKATEPE-BEYPAZARI (ANKARA)",
-      "magnitude": 1.8,
-      "depth_km": 10.1,
-      "date_utc": "2026-12-14 23:36:12",
-      "latitude": 40.1822,
-      "longitude": 31.7442,
-      "location_name": "Ankara"
-    },
-    {
-      "id": "j6Wo03jP7jyJm",
-      "title": "YEMISLI-SIMAV (KUTAHYA)",
-      "magnitude": 1.2,
-      "depth_km": 19.6,
-      "date_utc": "2026-12-14 23:30:53",
-      "latitude": 39.2483,
-      "longitude": 28.9658,
-      "location_name": "Kütahya"
-    },
-    {
-      "id": "JEbMybENiTu8u",
-      "title": "SAROS KORFEZI (EGE DENIZI)",
-      "magnitude": 1.3,
-      "depth_km": 18.1,
-      "date_utc": "2026-12-14 23:13:15",
-      "latitude": 40.459,
-      "longitude": 26.3318,
-      "location_name": "Ege Denizi"
-    },
-    {
-      "id": "TrRcs7GntEL3k",
-      "title": "GUNEYKOY-SIVRICE (ELAZIG)",
-      "magnitude": 1.2,
-      "depth_km": 4.6,
-      "date_utc": "2026-12-14 23:12:37",
-      "latitude": 38.4722,
-      "longitude": 39.3522,
-      "location_name": "Elazığ"
-    },
-    {
-      "id": "zUYZrGDN4BvSP",
-      "title": "KIZILGUR-SINDIRGI (BALIKESIR)",
-      "magnitude": 1.8,
-      "depth_km": 10.8,
-      "date_utc": "2026-12-14 23:11:46",
-      "latitude": 39.241,
-      "longitude": 28.0277,
-      "location_name": "Balıkesir"
-    },
-    {
-      "id": "kBayFkkpy7bsy",
-      "title": "GOKCEDAM-(OSMANIYE)",
-      "magnitude": 1.3,
-      "depth_km": 8.6,
-      "date_utc": "2026-12-14 23:10:23",
-      "latitude": 37.187,
-      "longitude": 36.1177,
-      "location_name": "Osmaniye"
-    },
-    {
-      "id": "0U7kaoZYZbadp",
-      "title": "TATLIKUYU-CEYHAN (ADANA)",
-      "magnitude": 1.4,
-      "depth_km": 11.9,
-      "date_utc": "2026-12-14 23:00:25",
-      "latitude": 37.109,
-      "longitude": 35.703,
-      "location_name": "Adana"
-    },
-    {
-      "id": "aDYmyXEb8WB6n",
-      "title": "HACET-KIRKAGAC (MANISA)",
-      "magnitude": 1.9,
-      "depth_km": 7.5,
-      "date_utc": "2026-12-14 22:58:00",
-      "latitude": 39.2178,
-      "longitude": 27.9873,
-      "location_name": "Manisa"
-    },
-    {
-      "id": "Ontb1dcxaBCe6",
-      "title": "EDREMIT KORFEZI (EGE DENIZI)",
-      "magnitude": 1.1,
-      "depth_km": 25.2,
-      "date_utc": "2026-12-14 22:20:48",
-      "latitude": 39.4223,
-      "longitude": 26.4447,
-      "location_name": "Ege Denizi"
-    },
-    {
-      "id": "jIhX_SU2A9Yk7",
-      "title": "KAYIRLAR-PULUMUR (TUNCELI)",
-      "magnitude": 1.5,
-      "depth_km": 19.9,
-      "date_utc": "2026-12-14 21:37:45",
-      "latitude": 39.3832,
-      "longitude": 40.0122,
-      "location_name": "Tunceli"
-    },
-    {
-      "id": "bRnfPpybeUYpZ",
-      "title": "UZUNKOL-KELKIT (GUMUSHANE)",
-      "magnitude": 1.5,
-      "depth_km": 4.7,
-      "date_utc": "2026-12-14 21:00:55",
-      "latitude": 39.9908,
-      "longitude": 39.2552,
-      "location_name": "Gümüşhane"
-    },
-    {
-      "id": "zWqByzReQZRDB",
-      "title": "KARBASAN-HISARCIK (KUTAHYA)",
-      "magnitude": 2.6,
-      "depth_km": 5.4,
-      "date_utc": "2026-12-14 20:51:57",
-      "latitude": 39.2143,
-      "longitude": 29.3805,
-      "location_name": "Kütahya"
-    },
-    {
-      "id": "1us9z9Dh3EnN2",
-      "title": "DANACILI-IMAMOGLU (ADANA)",
-      "magnitude": 1.1,
-      "depth_km": 22.8,
-      "date_utc": "2026-12-14 20:42:17",
-      "latitude": 37.273,
-      "longitude": 35.6892,
-      "location_name": "Adana"
-    },
-    {
-      "id": "YjBY4GEd7t1cY",
-      "title": "YENIYAPAN-GOKSUN (KAHRAMANMARAS)",
-      "magnitude": 1.5,
-      "depth_km": 5.8,
-      "date_utc": "2026-12-14 20:20:59",
-      "latitude": 38.1302,
-      "longitude": 36.6237,
-      "location_name": "Kahramanmaraş"
-    },
-    {
-      "id": "RI3GnLCEPH0Lk",
-      "title": "YAVUZLAR-BASKALE (VAN)",
-      "magnitude": 2.7,
-      "depth_km": 5,
-      "date_utc": "2026-12-14 20:18:50",
-      "latitude": 38.1905,
-      "longitude": 44.3117,
-      "location_name": "Van"
-    },
-    {
-      "id": "AHockHPkI4VzE",
-      "title": "INCECIK-ELBISTAN (KAHRAMANMARAS)",
-      "magnitude": 1.4,
-      "depth_km": 5.3,
-      "date_utc": "2026-12-14 20:05:21",
-      "latitude": 38.3875,
-      "longitude": 37.36,
-      "location_name": "Kahramanmaraş"
-    },
-    {
-      "id": "FZoT4CU5y0EPe",
-      "title": "KALECIK-HOZAT (TUNCELI)",
-      "magnitude": 1.3,
-      "depth_km": 15.5,
-      "date_utc": "2026-12-14 20:02:59",
-      "latitude": 39.0337,
-      "longitude": 39.1073,
-      "location_name": "Tunceli"
-    },
-    {
-      "id": "ZiOIx2lWMSKs9",
-      "title": "GAZIPINARI-ARTOVA (TOKAT)",
-      "magnitude": 1.2,
-      "depth_km": 11.9,
-      "date_utc": "2026-12-14 18:44:04",
-      "latitude": 40.1947,
-      "longitude": 36.217,
-      "location_name": "Tokat"
-    },
-    {
-      "id": "psSipY0jnlhLE",
-      "title": "KOVUKCINAR-FEKE (ADANA)",
-      "magnitude": 1.2,
-      "depth_km": 14.9,
-      "date_utc": "2026-12-14 18:39:05",
-      "latitude": 37.8037,
-      "longitude": 36.0537,
-      "location_name": "Adana"
-    },
-    {
-      "id": "4nRl97An0BgGf",
-      "title": "KARATAS-(DENIZLI)",
-      "magnitude": 1.3,
-      "depth_km": 9.7,
-      "date_utc": "2026-12-14 18:38:20",
-      "latitude": 37.6913,
-      "longitude": 29.205,
-      "location_name": "Denizli"
-    },
-    {
-      "id": "vU9NhkEHl7m6z",
-      "title": "KAYNAR-(KAHRAMANMARAS)",
-      "magnitude": 1.6,
-      "depth_km": 7.7,
-      "date_utc": "2026-12-14 18:28:12",
-      "latitude": 37.7825,
-      "longitude": 36.552,
-      "location_name": "Kahramanmaraş"
-    },
-    {
-      "id": "0flr0BLoQKITz",
-      "title": "SEKKOY-MILAS (MUGLA)",
-      "magnitude": 1.5,
-      "depth_km": 4.4,
-      "date_utc": "2026-12-14 18:24:43",
-      "latitude": 37.1243,
-      "longitude": 27.8932,
-      "location_name": "Muğla"
-    },
-    {
-      "id": "DOj1LJmmQSca8",
-      "title": "BUYUKYAPALAK-ELBISTAN (KAHRAMANMARAS)",
-      "magnitude": 1,
-      "depth_km": 5.2,
-      "date_utc": "2026-12-14 17:58:44",
-      "latitude": 38.3538,
-      "longitude": 37.2672,
-      "location_name": "Kahramanmaraş"
-    },
-    {
-      "id": "vLQrkDmc1LQTe",
-      "title": "NARLI-DALAMAN (MUGLA)",
-      "magnitude": 1.1,
-      "depth_km": 26.4,
-      "date_utc": "2026-12-14 17:56:43",
-      "latitude": 36.993,
-      "longitude": 29.0537,
-      "location_name": "Muğla"
-    },
-    {
-      "id": "JC8Duc2BVZsTD",
-      "title": "GAZIKOY-DARENDE (MALATYA)",
-      "magnitude": 1.6,
-      "depth_km": 7,
-      "date_utc": "2026-12-14 16:55:42",
-      "latitude": 38.4508,
-      "longitude": 37.4262,
-      "location_name": "Kahramanmaraş"
-    },
-    {
-      "id": "ZYl2jDwUfIZny",
-      "title": "SOGUT-SIMAV (KUTAHYA)",
-      "magnitude": 1.9,
-      "depth_km": 5.6,
-      "date_utc": "2026-12-14 15:45:11",
-      "latitude": 39.168,
-      "longitude": 29.0832,
-      "location_name": "Kütahya"
-    },
-    {
-      "id": "EuU9A5gjdKflx",
-      "title": "YEMISLI-SIMAV (KUTAHYA)",
-      "magnitude": 1.2,
-      "depth_km": 8.7,
-      "date_utc": "2026-12-14 14:42:18",
-      "latitude": 39.2495,
-      "longitude": 28.996,
-      "location_name": "Kütahya"
-    },
-    {
-      "id": "1vqplcKONZI4e",
-      "title": "YENILER-SIMAV (KUTAHYA)",
-      "magnitude": 2.2,
-      "depth_km": 6.9,
-      "date_utc": "2026-12-14 14:36:42",
-      "latitude": 39.25,
-      "longitude": 28.942,
-      "location_name": "Kütahya"
-    },
-    {
-      "id": "J9ojcnmDTWIyi",
-      "title": "CINARLI-PAZARCIK (KAHRAMANMARAS)",
-      "magnitude": 1.8,
-      "depth_km": 14.5,
-      "date_utc": "2026-12-14 14:29:35",
-      "latitude": 37.4607,
-      "longitude": 37.0813,
-      "location_name": "Kahramanmaraş"
-    },
-    {
-      "id": "fTbhDQbxhcdeZ",
-      "title": "PURSAKLAR (ANKARA)",
-      "magnitude": 1.8,
-      "depth_km": 8.1,
-      "date_utc": "2026-12-14 14:17:54",
-      "latitude": 40.0145,
-      "longitude": 32.873,
-      "location_name": "Ankara"
-    },
-    {
-      "id": "RqL6qYhxealCG",
-      "title": "UCKUYU-SULTANDAGI (AFYONKARAHISAR)",
-      "magnitude": 1.3,
-      "depth_km": 4.9,
-      "date_utc": "2026-12-14 13:57:46",
-      "latitude": 38.5712,
-      "longitude": 31.4382,
-      "location_name": "Afyon"
-    },
-    {
-      "id": "97lWARtt6cgo9",
-      "title": "YESILDAG-BEYSEHIR (KONYA)",
-      "magnitude": 2,
-      "depth_km": 4.4,
-      "date_utc": "2026-12-14 13:41:37",
-      "latitude": 37.5577,
-      "longitude": 31.4732,
-      "location_name": "Konya"
-    },
-    {
-      "id": "ZK_4vxELZ_mnY",
-      "title": "HALHALCA-INEGOL (BURSA)",
-      "magnitude": 1.8,
-      "depth_km": 5,
-      "date_utc": "2026-12-14 13:40:13",
-      "latitude": 40.1658,
-      "longitude": 29.4222,
-      "location_name": "Bursa"
-    },
-    {
-      "id": "PD2d4JNOoVQmI",
-      "title": "BOGATEPE-(KARS)",
-      "magnitude": 1.7,
-      "depth_km": 8.7,
-      "date_utc": "2026-12-14 13:25:56",
-      "latitude": 40.7773,
-      "longitude": 42.8893,
-      "location_name": "Kars"
-    },
-    {
-      "id": "ytPFnP57oo0qM",
-      "title": "SURIYE",
-      "magnitude": 1.8,
-      "depth_km": 6.7,
-      "date_utc": "2026-12-14 13:20:26",
-      "latitude": 36.1462,
-      "longitude": 36.846,
-      "location_name": "Suriye"
-    },
-    {
-      "id": "kmDzuie2dIAym",
-      "title": "BADEMLI ACIKLARI-CANAKKALE (EGE DENIZI)",
-      "magnitude": 1.4,
-      "depth_km": 15.1,
-      "date_utc": "2026-12-14 12:56:23",
-      "latitude": 39.3827,
-      "longitude": 25.9765,
-      "location_name": "Ege Denizi"
-    },
-    {
-      "id": "mUHWxpFCso1__",
-      "title": "EKINLIK-MARMARA (BALIKESIR)",
-      "magnitude": 0.8,
-      "depth_km": 3.5,
-      "date_utc": "2026-12-14 12:50:38",
-      "latitude": 40.6135,
-      "longitude": 27.4458,
-      "location_name": "Marmara Denizi"
-    },
-    {
-      "id": "Im8EfXGsBuH7w",
-      "title": "KARACAOREN-SIMAV (KUTAHYA)",
-      "magnitude": 1.4,
-      "depth_km": 13.4,
-      "date_utc": "2026-12-14 12:49:33",
-      "latitude": 39.1748,
-      "longitude": 29.0092,
-      "location_name": "Kütahya"
-    },
-    {
-      "id": "LXNCNsWqXNtmX",
-      "title": "SURIYE",
-      "magnitude": 1.8,
-      "depth_km": 20.8,
-      "date_utc": "2026-12-14 12:36:46",
-      "latitude": 36.6227,
-      "longitude": 38.6398,
-      "location_name": "Suriye"
-    },
-    {
-      "id": "gz5k8_tAQEwkh",
-      "title": "KIRTIL-SILIFKE (MERSIN)",
-      "magnitude": 1,
-      "depth_km": 5.1,
-      "date_utc": "2026-12-14 12:30:30",
-      "latitude": 36.2927,
-      "longitude": 33.7247,
-      "location_name": "Mersin"
-    },
-    {
-      "id": "omL7AN8EFsJxX",
-      "title": "BOZALAN-EZINE (CANAKKALE)",
-      "magnitude": 1.2,
-      "depth_km": 2.4,
-      "date_utc": "2026-12-14 12:29:56",
-      "latitude": 39.8567,
-      "longitude": 26.2443,
-      "location_name": "Çanakkale"
-    },
-    {
-      "id": "9l0ZxMUb9rDo_",
-      "title": "KARACAM-KOYCEGIZ (MUGLA)",
-      "magnitude": 1.2,
-      "depth_km": 29.4,
-      "date_utc": "2026-12-14 11:47:32",
-      "latitude": 36.9793,
-      "longitude": 28.9952,
-      "location_name": "Muğla"
-    },
-    {
-      "id": "pUI1l9QAvhXqF",
-      "title": "OTMANLAR-KOYCEGIZ (MUGLA)",
-      "magnitude": 1.4,
-      "depth_km": 15.4,
-      "date_utc": "2026-12-14 11:46:16",
-      "latitude": 37.0608,
-      "longitude": 28.9388,
-      "location_name": "Muğla"
-    },
-    {
-      "id": "LC95rMtjWl_FS",
-      "title": "UCKUYU-SULTANDAGI (AFYONKARAHISAR)",
-      "magnitude": 2.1,
-      "depth_km": 10.7,
-      "date_utc": "2026-12-14 10:51:01",
-      "latitude": 38.5707,
-      "longitude": 31.432,
-      "location_name": "Afyon"
     }
   ]
 }
