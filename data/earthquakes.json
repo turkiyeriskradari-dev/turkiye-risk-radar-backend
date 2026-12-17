@@ -1,8 +1,88 @@
 {
   "source": "Kandilli Rasathanesi (api.orhanaydogdu.com.tr uzerinden)",
-  "last_updated": "2026-12-17T19:52:18.223152+00:00",
+  "last_updated": "2026-12-17T23:13:38.710604+00:00",
   "record_count": 96,
   "data": [
+    {
+      "id": "FTTNzDl7MBgGx",
+      "title": "SOKUCEK-MAZGIRT (TUNCELI)",
+      "magnitude": 1.6,
+      "depth_km": 20,
+      "date_utc": "2026-12-18 01:31:48",
+      "latitude": 38.929,
+      "longitude": 39.8455,
+      "location_name": "Tunceli"
+    },
+    {
+      "id": "5OOevH4naKDEg",
+      "title": "SIVRICE (ELAZIG)",
+      "magnitude": 1,
+      "depth_km": 5.5,
+      "date_utc": "2026-12-18 01:21:28",
+      "latitude": 38.4688,
+      "longitude": 39.3222,
+      "location_name": "Elazığ"
+    },
+    {
+      "id": "MeWzpEzyuIra8",
+      "title": "EGE DENIZI",
+      "magnitude": 1.6,
+      "depth_km": 8.2,
+      "date_utc": "2026-12-18 01:15:09",
+      "latitude": 36.2583,
+      "longitude": 25.5417,
+      "location_name": "Ege Denizi"
+    },
+    {
+      "id": "xXekl2yDF6PFU",
+      "title": "KAYNAR-(KAHRAMANMARAS)",
+      "magnitude": 1.2,
+      "depth_km": 7.6,
+      "date_utc": "2026-12-18 00:15:59",
+      "latitude": 37.7705,
+      "longitude": 36.5747,
+      "location_name": "Kahramanmaraş"
+    },
+    {
+      "id": "s2r0fQcSVuNye",
+      "title": "AKGUMUS-ANDIRIN (KAHRAMANMARAS)",
+      "magnitude": 2.1,
+      "depth_km": 13.6,
+      "date_utc": "2026-12-17 23:57:52",
+      "latitude": 37.7418,
+      "longitude": 36.5522,
+      "location_name": "Kahramanmaraş"
+    },
+    {
+      "id": "Dg0FUjNg00WHj",
+      "title": "ESENLER-ISLAHIYE (GAZIANTEP)",
+      "magnitude": 1.5,
+      "depth_km": 5.6,
+      "date_utc": "2026-12-17 23:30:16",
+      "latitude": 36.8642,
+      "longitude": 36.5512,
+      "location_name": "Hatay"
+    },
+    {
+      "id": "EN6vE4TCZj9rY",
+      "title": "DIKILI ACIKLARI-IZMIR (EGE DENIZI)",
+      "magnitude": 0.9,
+      "depth_km": 5,
+      "date_utc": "2026-12-17 23:27:41",
+      "latitude": 39.0135,
+      "longitude": 26.7392,
+      "location_name": "Ege Denizi"
+    },
+    {
+      "id": "PVcSmQRw6b1z9",
+      "title": "BOLUKKAYA-PUTURGE (MALATYA)",
+      "magnitude": 3.4,
+      "depth_km": 2.2,
+      "date_utc": "2026-12-17 23:01:43",
+      "latitude": 38.2975,
+      "longitude": 38.7935,
+      "location_name": "Malatya"
+    },
     {
       "id": "lpL2OtXK5oB0U",
       "title": "EGE DENIZI",
@@ -882,86 +962,6 @@
       "latitude": 39.7482,
       "longitude": 43.8177,
       "location_name": "Ağrı"
-    },
-    {
-      "id": "Pi0KNXg_ycejW",
-      "title": "KAYNAR-(KAHRAMANMARAS)",
-      "magnitude": 2.1,
-      "depth_km": 9.2,
-      "date_utc": "2026-12-17 04:08:57",
-      "latitude": 37.806,
-      "longitude": 36.5855,
-      "location_name": "Kahramanmaraş"
-    },
-    {
-      "id": "aY1G8JUMy4kSG",
-      "title": "KUP-ALADAG (ADANA)",
-      "magnitude": 2,
-      "depth_km": 9.3,
-      "date_utc": "2026-12-17 04:06:49",
-      "latitude": 37.6818,
-      "longitude": 35.393,
-      "location_name": "Adana"
-    },
-    {
-      "id": "PKLkkzSu0PCQD",
-      "title": "AKOLUK-FEKE (ADANA)",
-      "magnitude": 1.7,
-      "depth_km": 5,
-      "date_utc": "2026-12-17 03:57:24",
-      "latitude": 37.7572,
-      "longitude": 36.0573,
-      "location_name": "Adana"
-    },
-    {
-      "id": "haZnOaL_EGtKN",
-      "title": "KARAKESE-(AMASYA)",
-      "magnitude": 1.9,
-      "depth_km": 9.2,
-      "date_utc": "2026-12-17 03:50:07",
-      "latitude": 40.825,
-      "longitude": 35.9628,
-      "location_name": "Amasya"
-    },
-    {
-      "id": "19QhoN5QdWiEm",
-      "title": "GIRIT ADASI (AKDENIZ)",
-      "magnitude": 1.8,
-      "depth_km": 5,
-      "date_utc": "2026-12-17 03:47:39",
-      "latitude": 35.3963,
-      "longitude": 26.6042,
-      "location_name": "Ege Denizi"
-    },
-    {
-      "id": "KK9BJYg1m0vEX",
-      "title": "DERE-KEMAH (ERZINCAN)",
-      "magnitude": 1.4,
-      "depth_km": 7.3,
-      "date_utc": "2026-12-17 03:43:47",
-      "latitude": 39.5113,
-      "longitude": 39.3202,
-      "location_name": "Erzincan"
-    },
-    {
-      "id": "N9qLAh6T4GGDN",
-      "title": "TAVAKLI ACIKLARI-CANAKKALE (EGE DENIZI)",
-      "magnitude": 1.4,
-      "depth_km": 9.6,
-      "date_utc": "2026-12-17 03:14:58",
-      "latitude": 39.6065,
-      "longitude": 26.0413,
-      "location_name": "Ege Denizi"
-    },
-    {
-      "id": "9LFje9u_Otnj4",
-      "title": "BEGRE-DOGANSEHIR (MALATYA)",
-      "magnitude": 1.4,
-      "depth_km": 5.9,
-      "date_utc": "2026-12-17 02:56:27",
-      "latitude": 38.075,
-      "longitude": 37.682,
-      "location_name": "Kahramanmaraş"
     }
   ]
 }
