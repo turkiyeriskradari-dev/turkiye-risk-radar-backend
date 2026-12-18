@@ -1,8 +1,108 @@
 {
   "source": "Kandilli Rasathanesi (api.orhanaydogdu.com.tr uzerinden)",
-  "last_updated": "2026-12-18T15:18:35.331919+00:00",
-  "record_count": 79,
+  "last_updated": "2026-12-18T19:53:36.729095+00:00",
+  "record_count": 59,
   "data": [
+    {
+      "id": "Pks8pKWTql75z",
+      "title": "ALIBEYCAGILI-KIRIKHAN (HATAY)",
+      "magnitude": 1.6,
+      "depth_km": 5.4,
+      "date_utc": "2026-12-18 21:45:18",
+      "latitude": 36.5865,
+      "longitude": 36.366,
+      "location_name": "Hatay"
+    },
+    {
+      "id": "mSWk5Go0urdez",
+      "title": "EGE DENIZI",
+      "magnitude": 1.3,
+      "depth_km": 4.3,
+      "date_utc": "2026-12-18 21:28:37",
+      "latitude": 36.6628,
+      "longitude": 25.7638,
+      "location_name": "Ege Denizi"
+    },
+    {
+      "id": "Yqp1htHvRl9nf",
+      "title": "SINANDEDE-SINDIRGI (BALIKESIR)",
+      "magnitude": 1.3,
+      "depth_km": 12.9,
+      "date_utc": "2026-12-18 21:08:30",
+      "latitude": 39.1352,
+      "longitude": 28.1325,
+      "location_name": "Balıkesir"
+    },
+    {
+      "id": "RLJQQ8ttF3kPl",
+      "title": "BOZKOY-GERMENCIK (AYDIN)",
+      "magnitude": 1.3,
+      "depth_km": 6.8,
+      "date_utc": "2026-12-18 21:05:25",
+      "latitude": 37.9627,
+      "longitude": 27.6425,
+      "location_name": "Aydın"
+    },
+    {
+      "id": "ioPP6nGKozSBs",
+      "title": "SOGUT-DOGANSEHIR (MALATYA)",
+      "magnitude": 1.4,
+      "depth_km": 8.1,
+      "date_utc": "2026-12-18 20:58:54",
+      "latitude": 38.0758,
+      "longitude": 37.7683,
+      "location_name": "Malatya"
+    },
+    {
+      "id": "LPdDhMV4odnBu",
+      "title": "DARIYERIBAKACAK-KAYNASLI (DUZCE)",
+      "magnitude": 2.7,
+      "depth_km": 3.1,
+      "date_utc": "2026-12-18 19:29:57",
+      "latitude": 40.8067,
+      "longitude": 31.424,
+      "location_name": "Düzce"
+    },
+    {
+      "id": "dFNXzZbPFPBZi",
+      "title": "GULPINAR ACIKLARI-CANAKKALE (EGE DENIZI)",
+      "magnitude": 3.3,
+      "depth_km": 11.9,
+      "date_utc": "2026-12-18 18:09:59",
+      "latitude": 39.4423,
+      "longitude": 25.8935,
+      "location_name": "Ege Denizi"
+    },
+    {
+      "id": "KpRbOiOv1JJTz",
+      "title": "GIRIT ADASI (AKDENIZ)",
+      "magnitude": 2.4,
+      "depth_km": 6.3,
+      "date_utc": "2026-12-18 18:05:25",
+      "latitude": 35.4488,
+      "longitude": 26.5622,
+      "location_name": "Ege Denizi"
+    },
+    {
+      "id": "O_D7p61CkCbsU",
+      "title": "GIRIT ADASI (AKDENIZ)",
+      "magnitude": 2.9,
+      "depth_km": 3.2,
+      "date_utc": "2026-12-18 18:03:21",
+      "latitude": 35.4463,
+      "longitude": 26.5938,
+      "location_name": "Ege Denizi"
+    },
+    {
+      "id": "6ZtLIJitkNUgQ",
+      "title": "ORTACA-(BALIKESIR)",
+      "magnitude": 1.2,
+      "depth_km": 5,
+      "date_utc": "2026-12-18 17:45:34",
+      "latitude": 39.7407,
+      "longitude": 27.821,
+      "location_name": "Balıkesir"
+    },
     {
       "id": "7b5dg5EqAGR7P",
       "title": "AKGUMUS-ANDIRIN (KAHRAMANMARAS)",
@@ -492,306 +592,6 @@
       "latitude": 38.2975,
       "longitude": 38.7935,
       "location_name": "Malatya"
-    },
-    {
-      "id": "lpL2OtXK5oB0U",
-      "title": "EGE DENIZI",
-      "magnitude": 2,
-      "depth_km": 6.8,
-      "date_utc": "2026-12-17 22:44:20",
-      "latitude": 39.908,
-      "longitude": 25.9265,
-      "location_name": "Ege Denizi"
-    },
-    {
-      "id": "9aOIo3VJeOsXV",
-      "title": "ALICERI-PUTURGE (MALATYA)",
-      "magnitude": 1.3,
-      "depth_km": 2.9,
-      "date_utc": "2026-12-17 21:43:36",
-      "latitude": 38.1303,
-      "longitude": 38.702,
-      "location_name": "Malatya"
-    },
-    {
-      "id": "5MLiYLpKFepe8",
-      "title": "YUKARIBURANDERE-PINARBASI (KAYSERI)",
-      "magnitude": 2.1,
-      "depth_km": 4.8,
-      "date_utc": "2026-12-17 20:59:26",
-      "latitude": 38.7332,
-      "longitude": 36.5318,
-      "location_name": "Kayseri"
-    },
-    {
-      "id": "q0AlqmPUlePC8",
-      "title": "AKDENIZ",
-      "magnitude": 1.8,
-      "depth_km": 17.1,
-      "date_utc": "2026-12-17 20:56:01",
-      "latitude": 35.8917,
-      "longitude": 34.0105,
-      "location_name": "Akdeniz Açıkları (Türkiye)"
-    },
-    {
-      "id": "fHe6va9D267vg",
-      "title": "BOZBEL-DALAMAN (MUGLA)",
-      "magnitude": 1.4,
-      "depth_km": 22.2,
-      "date_utc": "2026-12-17 20:33:34",
-      "latitude": 36.9125,
-      "longitude": 28.9755,
-      "location_name": "Muğla"
-    },
-    {
-      "id": "sGUUWTj5oVmdx",
-      "title": "CUKUROREN-(BOLU)",
-      "magnitude": 2.2,
-      "depth_km": 7,
-      "date_utc": "2026-12-17 20:18:37",
-      "latitude": 40.8288,
-      "longitude": 31.6477,
-      "location_name": "Bolu"
-    },
-    {
-      "id": "Koy7e6JqDeujN",
-      "title": "MANDIRA-SINDIRGI (BALIKESIR)",
-      "magnitude": 1.7,
-      "depth_km": 10.1,
-      "date_utc": "2026-12-17 20:16:46",
-      "latitude": 39.2288,
-      "longitude": 28.145,
-      "location_name": "Balıkesir"
-    },
-    {
-      "id": "LfBBe4rtQ0pU1",
-      "title": "SAHINKAYA-SINDIRGI (BALIKESIR)",
-      "magnitude": 1.8,
-      "depth_km": 11.8,
-      "date_utc": "2026-12-17 20:16:32",
-      "latitude": 39.2317,
-      "longitude": 28.0117,
-      "location_name": "Balıkesir"
-    },
-    {
-      "id": "q99W0eeZhrxzp",
-      "title": "IBILLER-SINDIRGI (BALIKESIR)",
-      "magnitude": 1.6,
-      "depth_km": 5.4,
-      "date_utc": "2026-12-17 20:09:42",
-      "latitude": 39.2557,
-      "longitude": 28.1347,
-      "location_name": "Balıkesir"
-    },
-    {
-      "id": "ad72yOBUg5hfT",
-      "title": "TASDELEN-YOMRA (TRABZON)",
-      "magnitude": 1.4,
-      "depth_km": 4.9,
-      "date_utc": "2026-12-17 20:07:37",
-      "latitude": 40.8852,
-      "longitude": 39.8787,
-      "location_name": "Trabzon"
-    },
-    {
-      "id": "dwHck33xs3nhU",
-      "title": "SINDIRGI (BALIKESIR)",
-      "magnitude": 1.2,
-      "depth_km": 12.5,
-      "date_utc": "2026-12-17 19:59:07",
-      "latitude": 39.2532,
-      "longitude": 28.1705,
-      "location_name": "Balıkesir"
-    },
-    {
-      "id": "_FBxRhvcpl0XV",
-      "title": "KARAGUR-SINDIRGI (BALIKESIR)",
-      "magnitude": 1.2,
-      "depth_km": 11.9,
-      "date_utc": "2026-12-17 19:27:58",
-      "latitude": 39.254,
-      "longitude": 28.0983,
-      "location_name": "Balıkesir"
-    },
-    {
-      "id": "y3AlUinNzyL1z",
-      "title": "IRIAGAC-YAZIHAN (MALATYA)",
-      "magnitude": 1.3,
-      "depth_km": 4.7,
-      "date_utc": "2026-12-17 19:11:08",
-      "latitude": 38.5473,
-      "longitude": 37.977,
-      "location_name": "Malatya"
-    },
-    {
-      "id": "QXLA4QE9o_rmx",
-      "title": "KOZLU-SINDIRGI (BALIKESIR)",
-      "magnitude": 1.2,
-      "depth_km": 8.1,
-      "date_utc": "2026-12-17 19:11:04",
-      "latitude": 39.2517,
-      "longitude": 28.0905,
-      "location_name": "Balıkesir"
-    },
-    {
-      "id": "8dk5ZTOr05zA3",
-      "title": "ALAKIR-SINDIRGI (BALIKESIR)",
-      "magnitude": 1.2,
-      "depth_km": 15,
-      "date_utc": "2026-12-17 19:09:31",
-      "latitude": 39.2238,
-      "longitude": 28.0455,
-      "location_name": "Balıkesir"
-    },
-    {
-      "id": "vpMk2O24ZwLzh",
-      "title": "KAGITHANE (ISTANBUL)",
-      "magnitude": 0.8,
-      "depth_km": 0,
-      "date_utc": "2026-12-17 19:09:03",
-      "latitude": 41.1103,
-      "longitude": 28.9782,
-      "location_name": "İstanbul"
-    },
-    {
-      "id": "2byfWznBT9Tfb",
-      "title": "HIRKATEPE-BEYPAZARI (ANKARA)",
-      "magnitude": 2.4,
-      "depth_km": 1.2,
-      "date_utc": "2026-12-17 19:03:38",
-      "latitude": 40.185,
-      "longitude": 31.7802,
-      "location_name": "Ankara"
-    },
-    {
-      "id": "ipOoiOJykhrsv",
-      "title": "KARAAGAC-KALE (MALATYA)",
-      "magnitude": 1.6,
-      "depth_km": 4.6,
-      "date_utc": "2026-12-17 18:58:53",
-      "latitude": 38.4082,
-      "longitude": 38.849,
-      "location_name": "Elazığ"
-    },
-    {
-      "id": "rxBlyfgAS26A5",
-      "title": "MANDIRA-SINDIRGI (BALIKESIR)",
-      "magnitude": 1.2,
-      "depth_km": 8.2,
-      "date_utc": "2026-12-17 18:56:29",
-      "latitude": 39.2262,
-      "longitude": 28.1352,
-      "location_name": "Balıkesir"
-    },
-    {
-      "id": "0Ky8dOBtCHgnk",
-      "title": "KERTIL-SINDIRGI (BALIKESIR)",
-      "magnitude": 1.2,
-      "depth_km": 8.6,
-      "date_utc": "2026-12-17 18:54:33",
-      "latitude": 39.2043,
-      "longitude": 28.1028,
-      "location_name": "Balıkesir"
-    },
-    {
-      "id": "ftb3YSDvMAjJJ",
-      "title": "IBILLER-SINDIRGI (BALIKESIR)",
-      "magnitude": 1.3,
-      "depth_km": 16,
-      "date_utc": "2026-12-17 18:54:09",
-      "latitude": 39.2555,
-      "longitude": 28.1228,
-      "location_name": "Balıkesir"
-    },
-    {
-      "id": "R4HIU8lqS5sva",
-      "title": "KOZLU-SINDIRGI (BALIKESIR)",
-      "magnitude": 2.1,
-      "depth_km": 7.2,
-      "date_utc": "2026-12-17 18:52:36",
-      "latitude": 39.2423,
-      "longitude": 28.1003,
-      "location_name": "Balıkesir"
-    },
-    {
-      "id": "SAlixQi26sMgg",
-      "title": "SINDIRGI (BALIKESIR)",
-      "magnitude": 2.2,
-      "depth_km": 5.4,
-      "date_utc": "2026-12-17 18:52:06",
-      "latitude": 39.2432,
-      "longitude": 28.1797,
-      "location_name": "Balıkesir"
-    },
-    {
-      "id": "qNYrHRej9K6gg",
-      "title": "MANDIRA-SINDIRGI (BALIKESIR)",
-      "magnitude": 1.4,
-      "depth_km": 7.2,
-      "date_utc": "2026-12-17 18:50:50",
-      "latitude": 39.2315,
-      "longitude": 28.1517,
-      "location_name": "Balıkesir"
-    },
-    {
-      "id": "tFRGIXwisaz9S",
-      "title": "BAYIRLI-SINDIRGI (BALIKESIR)",
-      "magnitude": 2.2,
-      "depth_km": 9.4,
-      "date_utc": "2026-12-17 18:49:52",
-      "latitude": 39.2382,
-      "longitude": 28.1218,
-      "location_name": "Balıkesir"
-    },
-    {
-      "id": "Q5loQNckD9YuN",
-      "title": "MANDIRA-SINDIRGI (BALIKESIR)",
-      "magnitude": 1.7,
-      "depth_km": 7.7,
-      "date_utc": "2026-12-17 18:49:09",
-      "latitude": 39.238,
-      "longitude": 28.1317,
-      "location_name": "Balıkesir"
-    },
-    {
-      "id": "NWzG9t6Xc5fPg",
-      "title": "ORMANICI-SINDIRGI (BALIKESIR)",
-      "magnitude": 1.1,
-      "depth_km": 11.1,
-      "date_utc": "2026-12-17 18:47:46",
-      "latitude": 39.151,
-      "longitude": 28.0947,
-      "location_name": "Balıkesir"
-    },
-    {
-      "id": "yonaQW2VG2AIT",
-      "title": "MANDIRA-SINDIRGI (BALIKESIR)",
-      "magnitude": 2.1,
-      "depth_km": 8.9,
-      "date_utc": "2026-12-17 18:46:38",
-      "latitude": 39.2388,
-      "longitude": 28.1448,
-      "location_name": "Balıkesir"
-    },
-    {
-      "id": "JnFtmt5zpVUd9",
-      "title": "SAHINKAYA-SINDIRGI (BALIKESIR)",
-      "magnitude": 1.4,
-      "depth_km": 9.4,
-      "date_utc": "2026-12-17 18:45:46",
-      "latitude": 39.2025,
-      "longitude": 28.0598,
-      "location_name": "Balıkesir"
-    },
-    {
-      "id": "63YNQcdW5_35B",
-      "title": "KIZILCA-BASKALE (VAN)",
-      "magnitude": 1.8,
-      "depth_km": 5,
-      "date_utc": "2026-12-17 18:32:05",
-      "latitude": 38.1045,
-      "longitude": 44.2655,
-      "location_name": "Van"
     }
   ]
 }
