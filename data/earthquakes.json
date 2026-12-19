@@ -1,8 +1,148 @@
 {
   "source": "Kandilli Rasathanesi (api.orhanaydogdu.com.tr uzerinden)",
-  "last_updated": "2026-12-19T13:40:31.639135+00:00",
+  "last_updated": "2026-12-19T17:54:08.426417+00:00",
   "record_count": 99,
   "data": [
+    {
+      "id": "N4AyklQof4zwm",
+      "title": "BOZALAN-MENEMEN (IZMIR)",
+      "magnitude": 2.6,
+      "depth_km": 7.1,
+      "date_utc": "2026-12-19 20:35:11",
+      "latitude": 38.7145,
+      "longitude": 27.1928,
+      "location_name": "İzmir"
+    },
+    {
+      "id": "h96b7HcDvr8LY",
+      "title": "MARMARA DENIZI",
+      "magnitude": 0.8,
+      "depth_km": 5,
+      "date_utc": "2026-12-19 19:57:35",
+      "latitude": 40.5355,
+      "longitude": 27.1267,
+      "location_name": "Marmara Denizi"
+    },
+    {
+      "id": "nmMpYNFKV_GcB",
+      "title": "SOGUTLU-PUTURGE (MALATYA)",
+      "magnitude": 1,
+      "depth_km": 28.7,
+      "date_utc": "2026-12-19 19:45:00",
+      "latitude": 38.1927,
+      "longitude": 38.5987,
+      "location_name": "Adıyaman"
+    },
+    {
+      "id": "HDw6RBbJ1vgmo",
+      "title": "GUNDEGER-PUTURGE (MALATYA)",
+      "magnitude": 1.1,
+      "depth_km": 4.5,
+      "date_utc": "2026-12-19 19:11:32",
+      "latitude": 38.3007,
+      "longitude": 38.8587,
+      "location_name": "Malatya"
+    },
+    {
+      "id": "HqEqD5CfrsMnw",
+      "title": "GIRIT ADASI (AKDENIZ)",
+      "magnitude": 1.9,
+      "depth_km": 5.5,
+      "date_utc": "2026-12-19 19:11:27",
+      "latitude": 35.2627,
+      "longitude": 26.7058,
+      "location_name": "Akdeniz Açıkları (Türkiye - Yunanistan)"
+    },
+    {
+      "id": "d3ZTUjob29aHT",
+      "title": "BOLUKKAYA-PUTURGE (MALATYA)",
+      "magnitude": 2.1,
+      "depth_km": 6.8,
+      "date_utc": "2026-12-19 19:07:33",
+      "latitude": 38.306,
+      "longitude": 38.813,
+      "location_name": "Malatya"
+    },
+    {
+      "id": "eMXDEyWbKm0MP",
+      "title": "EGE DENIZI",
+      "magnitude": 1.9,
+      "depth_km": 58.8,
+      "date_utc": "2026-12-19 18:02:16",
+      "latitude": 36.9682,
+      "longitude": 25.0063,
+      "location_name": "Yunanistan"
+    },
+    {
+      "id": "3_nbfi062nV1s",
+      "title": "GIRIT ADASI (AKDENIZ)",
+      "magnitude": 2,
+      "depth_km": 11.5,
+      "date_utc": "2026-12-19 18:01:55",
+      "latitude": 35.3823,
+      "longitude": 26.6437,
+      "location_name": "Ege Denizi"
+    },
+    {
+      "id": "BMWZ9Z8iYUSZ1",
+      "title": "KIBRIS-DEGIRMENLIK",
+      "magnitude": 1.5,
+      "depth_km": 15.7,
+      "date_utc": "2026-12-19 17:21:25",
+      "latitude": 35.2862,
+      "longitude": 33.636,
+      "location_name": "Kıbrıs"
+    },
+    {
+      "id": "r28HFJoNveYoP",
+      "title": "DURUKKAS-MURADIYE (VAN)",
+      "magnitude": 2.3,
+      "depth_km": 7,
+      "date_utc": "2026-12-19 17:13:48",
+      "latitude": 38.9407,
+      "longitude": 43.6858,
+      "location_name": "Van"
+    },
+    {
+      "id": "qdqVFl5J6MTbQ",
+      "title": "UCKUYU-SULTANDAGI (AFYONKARAHISAR)",
+      "magnitude": 1.5,
+      "depth_km": 5.4,
+      "date_utc": "2026-12-19 17:08:47",
+      "latitude": 38.5647,
+      "longitude": 31.4105,
+      "location_name": "Afyon"
+    },
+    {
+      "id": "c2yRShmMufqdF",
+      "title": "IRAK",
+      "magnitude": 3.2,
+      "depth_km": 9.7,
+      "date_utc": "2026-12-19 17:00:56",
+      "latitude": 36.8277,
+      "longitude": 42.3492,
+      "location_name": "Irak"
+    },
+    {
+      "id": "hSSWyfLAt_Q_N",
+      "title": "GIRIT ADASI (AKDENIZ)",
+      "magnitude": 2.1,
+      "depth_km": 5,
+      "date_utc": "2026-12-19 16:53:16",
+      "latitude": 35.3907,
+      "longitude": 26.604,
+      "location_name": "Ege Denizi"
+    },
+    {
+      "id": "3uzgBbDKWEMi1",
+      "title": "FINDICAK-GEMLIK (BURSA)",
+      "magnitude": 1.1,
+      "depth_km": 1.5,
+      "date_utc": "2026-12-19 16:30:11",
+      "latitude": 40.3477,
+      "longitude": 29.3377,
+      "location_name": "Bursa"
+    },
     {
       "id": "QXLe93ixaELfr",
       "title": "GIRIT ADASI (AKDENIZ)",
@@ -852,146 +992,6 @@
       "latitude": 37.6017,
       "longitude": 36.3733,
       "location_name": "Kahramanmaraş"
-    },
-    {
-      "id": "fw4bZUadhBLfl",
-      "title": "GOKOVA KORFEZI (EGE DENIZI)",
-      "magnitude": 1.8,
-      "depth_km": 9.7,
-      "date_utc": "2026-12-18 21:51:12",
-      "latitude": 37.0442,
-      "longitude": 28.2495,
-      "location_name": "Muğla"
-    },
-    {
-      "id": "Pks8pKWTql75z",
-      "title": "ALIBEYCAGILI-KIRIKHAN (HATAY)",
-      "magnitude": 1.6,
-      "depth_km": 5.4,
-      "date_utc": "2026-12-18 21:45:18",
-      "latitude": 36.5865,
-      "longitude": 36.366,
-      "location_name": "Hatay"
-    },
-    {
-      "id": "mSWk5Go0urdez",
-      "title": "EGE DENIZI",
-      "magnitude": 1.3,
-      "depth_km": 4.3,
-      "date_utc": "2026-12-18 21:28:37",
-      "latitude": 36.6628,
-      "longitude": 25.7638,
-      "location_name": "Ege Denizi"
-    },
-    {
-      "id": "Yqp1htHvRl9nf",
-      "title": "SINANDEDE-SINDIRGI (BALIKESIR)",
-      "magnitude": 1.3,
-      "depth_km": 12.9,
-      "date_utc": "2026-12-18 21:08:30",
-      "latitude": 39.1352,
-      "longitude": 28.1325,
-      "location_name": "Balıkesir"
-    },
-    {
-      "id": "RLJQQ8ttF3kPl",
-      "title": "BOZKOY-GERMENCIK (AYDIN)",
-      "magnitude": 1.3,
-      "depth_km": 6.8,
-      "date_utc": "2026-12-18 21:05:25",
-      "latitude": 37.9627,
-      "longitude": 27.6425,
-      "location_name": "Aydın"
-    },
-    {
-      "id": "ioPP6nGKozSBs",
-      "title": "SOGUT-DOGANSEHIR (MALATYA)",
-      "magnitude": 1.4,
-      "depth_km": 8.1,
-      "date_utc": "2026-12-18 20:58:54",
-      "latitude": 38.0758,
-      "longitude": 37.7683,
-      "location_name": "Malatya"
-    },
-    {
-      "id": "aFkDfqOwkjPJR",
-      "title": "ZEYTINKOY-SELCUK (IZMIR)",
-      "magnitude": 1.1,
-      "depth_km": 24.1,
-      "date_utc": "2026-12-18 20:52:25",
-      "latitude": 37.9525,
-      "longitude": 27.2742,
-      "location_name": "İzmir"
-    },
-    {
-      "id": "LPdDhMV4odnBu",
-      "title": "DARIYERIBAKACAK-KAYNASLI (DUZCE)",
-      "magnitude": 2.7,
-      "depth_km": 3.1,
-      "date_utc": "2026-12-18 19:29:57",
-      "latitude": 40.8067,
-      "longitude": 31.424,
-      "location_name": "Düzce"
-    },
-    {
-      "id": "dFNXzZbPFPBZi",
-      "title": "GULPINAR ACIKLARI-CANAKKALE (EGE DENIZI)",
-      "magnitude": 3.3,
-      "depth_km": 11.9,
-      "date_utc": "2026-12-18 18:09:59",
-      "latitude": 39.4423,
-      "longitude": 25.8935,
-      "location_name": "Ege Denizi"
-    },
-    {
-      "id": "KpRbOiOv1JJTz",
-      "title": "GIRIT ADASI (AKDENIZ)",
-      "magnitude": 2.4,
-      "depth_km": 6.3,
-      "date_utc": "2026-12-18 18:05:25",
-      "latitude": 35.4488,
-      "longitude": 26.5622,
-      "location_name": "Ege Denizi"
-    },
-    {
-      "id": "O_D7p61CkCbsU",
-      "title": "GIRIT ADASI (AKDENIZ)",
-      "magnitude": 2.9,
-      "depth_km": 3.2,
-      "date_utc": "2026-12-18 18:03:21",
-      "latitude": 35.4463,
-      "longitude": 26.5938,
-      "location_name": "Ege Denizi"
-    },
-    {
-      "id": "6ZtLIJitkNUgQ",
-      "title": "ORTACA-(BALIKESIR)",
-      "magnitude": 1.2,
-      "depth_km": 5,
-      "date_utc": "2026-12-18 17:45:34",
-      "latitude": 39.7407,
-      "longitude": 27.821,
-      "location_name": "Balıkesir"
-    },
-    {
-      "id": "7b5dg5EqAGR7P",
-      "title": "AKGUMUS-ANDIRIN (KAHRAMANMARAS)",
-      "magnitude": 1.8,
-      "depth_km": 5.8,
-      "date_utc": "2026-12-18 17:18:33",
-      "latitude": 37.7482,
-      "longitude": 36.5658,
-      "location_name": "Kahramanmaraş"
-    },
-    {
-      "id": "aTaNlh8fxilXH",
-      "title": "BUYUKOBA-ILGIN (KONYA)",
-      "magnitude": 0.9,
-      "depth_km": 27.9,
-      "date_utc": "2026-12-18 17:11:13",
-      "latitude": 38.5087,
-      "longitude": 31.9778,
-      "location_name": "Konya"
     }
   ]
 }
