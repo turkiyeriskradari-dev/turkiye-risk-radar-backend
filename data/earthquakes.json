@@ -1,37 +1,6 @@
 {
   "source": "Kandilli Rasathanesi (api.orhanaydogdu.com.tr uzerinden)",
-  "last_updated": "2026-12-29T09:26:06.239255+00:00",
-  "record_count": 3,
-  "data": [
-    {
-      "id": "E7LzPhlVL8ar8",
-      "title": "GIRIT ADASI (AKDENIZ)",
-      "magnitude": 4.7,
-      "depth_km": 5.5,
-      "date_utc": "2026-12-28 13:27:13",
-      "latitude": 35.479,
-      "longitude": 26.5953,
-      "location_name": "Ege Denizi"
-    },
-    {
-      "id": "ADh9i3hxxSUq5",
-      "title": "HAMIDIYE-CEYHAN (ADANA)",
-      "magnitude": 2.2,
-      "depth_km": 12.2,
-      "date_utc": "2026-12-28 13:19:43",
-      "latitude": 36.9945,
-      "longitude": 36.0228,
-      "location_name": "Hatay"
-    },
-    {
-      "id": "y4sR1APoAkFGb",
-      "title": "KARAKOCA-SIMAV (KUTAHYA)",
-      "magnitude": 0.9,
-      "depth_km": 8.9,
-      "date_utc": "2026-12-28 13:09:37",
-      "latitude": 39.2732,
-      "longitude": 28.9668,
-      "location_name": "Kütahya"
-    }
-  ]
+  "last_updated": "2026-12-29T17:27:19.735121+00:00",
+  "record_count": 0,
+  "data": []
 }
